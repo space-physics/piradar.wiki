@@ -7,10 +7,8 @@ We can verify via BU Amateur Radio Club high power transmitter that groundwave i
 
 Low sunspot number drives critical frequency lower, so we may be only able to run tests during daylight hours in the 7 MHz band.
 
-<figure>
-<img src="/images/2016/piradar_testmap.jpg" alt="map of selected New England universities" style="width:80%">
-<figcaption>Map of BU and potential test sites</figcaption>
-</figure>
+![](https://www.scivision.co/images/2016/piradar_testmap.jpg)
+*Map of BU and potential test sites*
 
 Ham radio operators may want to test (this is designed for hams to use after all).
 
