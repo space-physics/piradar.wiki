@@ -1,1 +1,74 @@
-Piradar's prototype may or may not involve a Raspberry Pi, but the first steps might include replicating the Haystack jitter experiment.
+## Block diagram
+
+![](https://www.scivision.co/images/2016/piradar_block.svg)
+*Radar conceptual block diagram*
+
+Receiver and transmitter use separate antennas for simplicity to start.
+
+### RF switching
+We need to avoid burning out the front end of the receiver on
+transmit.
+A PIN diode or mechanical relay can be used for this purpose.
+Given the low power and frequent switching, a PIN diode may be the
+suitable choice.
+
+[example of PIN diode switching](https://www.arrl.org/files/file/Technology/tis/info/pdf/9101024.pdf)
+ You don't need the specific filters they used, it was just an example application.
+
+There are caveats of using PIN diodes at low frequencies, however.
+Consider we may want to operate as low as 3.5 MHz.
+
+### Receiver
+Previous experiments used an expensive Ettus Research transceiver.
+Perhaps a $20 RTL2832-based USB receiver can do the job.
+[SpyVerter](http://www.rtl-sdr.com/review-of-the-spyverter-upconverter/) costs $49 and is said to be of good quality (but good enough for this project w.r.t. jitter?).
+If the receiver doesn't have the frequency range you want to listen in, you can use an upconvertor to get in range (e.g. filter and mixer).
+
+### Upconvertor
+This may be implemented as a fixed-frequency oscillator, bandpass filter, and mixer.
+Here is an [integrated RTL2832](http://www.zao.jp/radio/soft66rtl/soft66q.php) with convertor etc. for under $50 covering 3 kHz to 1.7 GHz.
+You can find [several more](http://www.rtl-sdr.com/tag/upconverter/) integrated and modular frequency convertor solutions.
+
+### Transmitter
+One of the first things to tackle is whether it's wiser to just use a PLL or DDS chip that can talk to any singleboard computer, perhaps using an eval kit.
+Although it does seem cool to use the built-in Raspberry Pi PLL, there are also upsides to not being dependent on one piece of hardware that could change at any time.
+
+Synthesizers such as the [Si5351B](https://www.qrp-labs.com/images/synth/si5351a.pdf) can frequency modulate with limited bandwidth.
+We will need to consider which parameters we need to modulate (amplitude, phase, frequency) with our psuedonoise waveform.
+
+### Transmitter filter
+[§ 97.307(d)](https://www.law.cornell.edu/cfr/text/47/97.307) requires spurious emissions (harmonics are typically the largest spurious emission on unfiltered transmitters) to be suppressed to 43 dB below desired emission.
+This is typically accomplished via a low-pass filter.
+
+Fixed-cutoff frequency LPFs are [available for less than $5](http://shop.qrp-labs.com/LPF).
+Initially we are interested in the 7 MHz band, and so there is a range of frequenies we can use with a given LPF before either:
+
+1. we are too close to cutoff frequency (SWR high, power throughput drops)
+2. we are too far below cutoff frequency (harmonics start to leak through filter)
+
+This is a relatively simple issue.
+For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.
+
+### Power supply
+We assume there is 120 Vac utility mains power available.
+There might be occasional outages so we do want to system to come back up by itself without human intervention.
+Because of the deployments to northern latitudes where sunlight isn't available in winter, we aren't concerned with providing our own power for the first generation prototype.
+We don't want to be a power hog however, for future situations where there might be deployments using on-site renewable energy sources (wind,solar).
+
+### System Sychronization (Time, Frequency)
+GPS 1PPS receivers are [available for $50](https://www.sparkfun.com/products/11058).
+The computer clock drifts due to errors in the timebase.
+These errors can be adjusted on an ongoing basis (compensating for diurnal temperature drift) by a 1PPS from a $50 GPS.
+
+The transmitter frequency can be adjusted to remove bias in the following ways:
+
+* monitor on-air frequency standard such as [WWV](https://www.nist.gov/time-and-frequency-services/nist-radio-stations/wwv), [CHU](http://www.nrc-cnrc.gc.ca/eng/services/time/short_wave.html) or one of many other [frequency/time reference stations](http://ac6v.com/standard.htm).
+* clever method via 1PPS perhaps
+
+#### GPSDO
+if needed, GPSDO reference provides a far more accurate frequency reference.
+GPSDO are available new from $175
+
+* [Geppetto](https://www.tindie.com/products/nsayer/gps-disciplined-xcxo/)
+* [BG7TBL](http://www.ebay.com/itm/171742240714)
+* [Jackson Labs](http://jackson-labs.com/) (more expensive, pro grade)
