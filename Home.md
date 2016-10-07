@@ -1,1 +1,53 @@
-Welcome to the piradar wiki!
+## Background on aeronomy radars
+Remote sensing of the upper atmosphere of earth has historically included giant radars costing $100M (e.g. Arecibo).
+We propose an inexpensive radar network costing less than $200 per node that citizen scientists and primary school science classes can build and deploy.
+The radar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise waveforms hundreds of kilometers in the shortwave radio bands.
+The waveforms simultaneously measure atmospheric characteristics and contain data relayed to the cloud for offline processing for purposes including:
+
+* 4-D imaging of the Earth’s atmosphere/ionosphere
+* data relay from isolated sites (e.g. flood alarm, tracking animals)
+* Solar storm impact detection and quantification
+
+## PiRadar Project Description
+Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
+System architecture is highly flexible, and nearly any single-board computer may be suitable.
+
+An RF receiver is necessary; one option is using a $20 RTL USB stick with a $50 upconverter board.
+The radar system will be documented and described sufficient for a “hackaday” type article enabling citizen scientists and school teachers to build and deploy their own.
+Designing a custom PCB will allow substantial cost reduction, critical for adoption in economically disadvantaged areas.
+
+## Competing/Complementary systems
+The PiRadar system has two primary functions
+
+1. data transceiver-long range (> 100 km) broadband HF
+2. ionospheric radar
+
+
+### HF long-range infrastructure-less data transceivers
+
+* [ALE](https://en.wikipedia.org/wiki/Automatic_link_establishment) (Automatic Link Establishment)
+* [Winlink](http://www.philsherrod.com/Winlink/Radio_Only_Winlink.pdf)
+
+The problems these systems have in common for our experiments and deployments include
+1. too expensive radios ~$1000 ham radio transceivers
+2. too little instantaneous bandwidth: < 3.5 kHz typically.
+
+These systems fail to use [Shannon-Hartley theorem](https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem) optimally.
+One can trade bandwidth and/or time for power<-->SNR.
+In essence we are proposing a more optimal use of scarce RF resources by using low-power pseudonoise broadband waveforms that other users will scarcely detect.
+
+### Complementary ionospheric radars
+We don't think of these systems as competing but rather complementing.
+Other types of instruments e.g. optical are also experiencing the revolution of dense networks of small cheap sensors completings large single site sensors.
+
+* [SuperDARN](http://superdarn.usask.ca/): excellent global network running for over 20 years, costing just over [$1 million per site](http://sciencenordic.com/launching-swarm-rockets-find-cause-gps-chaos). SuperDARN observes on timescale of minutes in the 8-20 MHz range. We propose time resolution on timescale of seconds in the 3-10 MHz range.
+* [Arecibo](http://www.naic.edu/~phil/hardware/xmiter430/430tx_manual_hagen.pdf) this is a UHF incoherent scatter radar studying the ionosphere from a single site and with mechanical steering. Naturally, a 330 meter dish antenna in the mountains is very expensive.
+* [FAST](http://fast.bao.ac.cn/en) and {GBT](https://science.nrao.edu/facilities/gbt/) similar: cost/size/single site
+
+### competing hardware
+
+* [HackRF One](https://greatscottgadgets.com/hackrf/) $300, 20 MHz bandwidth.
+* [BladeRF x40](https://www.nuand.com/blog/product/bladerf-x40/)  $420, 40 MHz bandwidth.
+* [Ettus B20x](https://www.ettus.com/product/details/USRP-B205mini-i) $750, 56 MHz bandwidth.
+
+Common problem with these is too much bandwidth, requiring too powerful computer to handle their output.
