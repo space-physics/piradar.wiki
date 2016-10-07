@@ -68,3 +68,25 @@ Other types of instruments e.g. optical are also experiencing the revolution of 
 * [Ettus B20x](https://www.ettus.com/product/details/USRP-B205mini-i) $750, 56 MHz bandwidth.
 
 Common problem with these is too much bandwidth, requiring too powerful computer to handle their output.
+
+## Other crowd-sourced radio science projects
+Numerous other crowd-sourced radio science projects out there, including:
+
+* [Radio Jove](http://www.radiojove.org/SUG/) 20 MHz receiver network
+listening to Jupiter's decametric radiation. Seems to use spectrum vs.
+time.
+* [Aurorasaurus](http://aurorasaurus.org) actually for optical
+measurements, but has great citizen use and visualization.
+
+
+
+## References
+[PLL modulation](http://cp.literature.agilent.com/litweb/pdf/ads15/dgpll/dgpll023.html)
+
+[math of PLL modulation](http://www.aicdesign.org/2003%20PLL%20Slides/L070-Mod&Demod-2UP(9_1_03).pdf)
+
+[Fundamentals of DDS (9 pages)](http://www.analog.com/media/en/training-seminars/tutorials/MT-085.pdf)
+
+[DDS waveform generation (we might be interested in Figure 6 operation)](http://www.analog.com/library/analogdialogue/archives/46-01/DDS_devices.html)
+
+[DDS app note](http://www.thinksrs.com/downloads/PDFs/ApplicationNotes/DDS.pdf)
