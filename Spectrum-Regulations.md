@@ -1,0 +1,1 @@
+Some [brainstorming](/ionospheric-probing-via-amateur-radio-bands-spectral-regulations-brainstorming/) on spectral regulations vis amateur radio.
