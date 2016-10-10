@@ -12,6 +12,7 @@ The waveforms simultaneously measure atmospheric characteristics and contain dat
 ## PiRadar Project Description
 Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
 System architecture is highly flexible, and nearly any single-board computer may be suitable.
+$10 DDS chips like the [AD9834](http://www.digikey.com/catalog/en/partgroup/ad9834-ad9838/9595) allow synthesizing frequencies from DC to VHF with arbitrary modulation.
 
 An RF receiver is necessary; one option is using a $20 RTL USB stick with a $50 upconverter board.
 The radar system will be documented and described sufficient for a “hackaday” type article enabling citizen scientists and school teachers to build and deploy their own.
