@@ -28,4 +28,4 @@ A question with using Rpi or Beaglebone with SDR is does it have enough CPU to d
 
 [Project for Raspberry Pi running HackRF](https://github.com/crescentvenus/WALB) -- but could an Rpi3 run 2 HackRFs simultaneously or one HackRF and one RTL2832 simultaneously?
 
-[Descripton of BeagleBone Black with Ettus B200](https://discourse.criticalengineering.org/t/howto-gsm-base-station-with-the-beaglebone-black-debian-gnu-linux-and-a-usrp/56)
+[Descripton of BeagleBone Black with Ettus B200](https://discourse.criticalengineering.org/t/howto-gsm-base-station-with-the-beaglebone-black-debian-gnu-linux-and-a-usrp/56)  -- the Raspberry Pi 2 and 3 both generally have a lot more CPU power than the BBB. But there are some places w.r.t. I/O that the BBB still wins. Not sure if they apply here.
