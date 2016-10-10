@@ -33,7 +33,11 @@ You can find [several more](http://www.rtl-sdr.com/tag/upconverter/) integrated 
 One of the first things to tackle is whether it's wiser to just use a PLL or DDS chip that can talk to any singleboard computer, perhaps using an eval kit.
 Although it does seem cool to use the built-in Raspberry Pi PLL, there are also upsides to not being dependent on one piece of hardware that could change at any time.
 
-Synthesizers such as the [Si5351B](https://www.qrp-labs.com/images/synth/si5351a.pdf) can frequency modulate with limited bandwidth.
+Synthesizers choices include:
+
+* [Si5351B](https://www.qrp-labs.com/images/synth/si5351a.pdf) can frequency modulate with limited bandwidth.
+* [AD9834](http://www.digikey.com/catalog/en/partgroup/ad9834-ad9838/9595) $10 chip up to 75 MHz center frequency, DDS arbitrary modulation, [AD9834 eval board](http://www.analog.com/media/en/technical-documentation/user-guides/UG-266.pdf) under $100.
+
 We will need to consider which parameters we need to modulate (amplitude, phase, frequency) with our psuedonoise waveform.
 
 ### Transmitter filter
