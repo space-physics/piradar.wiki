@@ -48,11 +48,23 @@ Other types of instruments e.g. optical are also experiencing the revolution of 
 
 ### competing hardware
 
-* [HackRF One](https://greatscottgadgets.com/hackrf/) $300, 20 MHz bandwidth.
+* [HackRF One](https://greatscottgadgets.com/hackrf/) $300, 20 MHz bandwidth. [HackRF One block diagram](https://github.com/mossmann/hackrf/wiki/Hardware-Components#block-diagrams)
 * [BladeRF x40](https://www.nuand.com/blog/product/bladerf-x40/)  $420, 40 MHz bandwidth.
 * [Ettus B20x](https://www.ettus.com/product/details/USRP-B205mini-i) $750, 56 MHz bandwidth.
 
-Common problem with these is too much bandwidth, requiring too powerful computer to handle their output.
+The above are all good to excellent choices for their purposes, which often is on-air cellular, Wifi, bluetooth or high-resolution radar. 
+However:
+
+* Inexpensive <$100 PCs currently have trouble handling the full bandwidth of these radios.
+* we need < 1 MHz bandwidth
+
+These radios take the approach of using a frequency synthesizer and IQ mixer for highly frequency-agile (several GHz) broad bandwidth (tens of MHz) transceivers.
+
+By distinction, our application requires only several MHz of frequency agility and < 1 MHz bandwidth. 
+It is possible that we can omit the IQ mixer and external DACs and simply modulate the frequency synthesizer itself, saving a great deal of cost and complexity.
+
+To do so probably requires a microprocessor or FPGA to clock in the preprogrammed modulation sequence.
+The AD9834 eval board has a Blackfin MPU enabling control and modulation.
 
 ## Other crowd-sourced radio science projects
 Numerous other crowd-sourced radio science projects out there, including:
