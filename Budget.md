@@ -17,4 +17,8 @@ Here are a few choices for #4-#6 vs. cost
 
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
-Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL |          35+50+0 = $85
+Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL | 35+50+0 = $85
+NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
+NUC / i5  | HackRF One | HackRF One  |   520 + 324 + 324 = $1168
+
+[Project for Raspberry Pi running HackRF](https://github.com/crescentvenus/WALB)
