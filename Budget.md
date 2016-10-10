@@ -9,7 +9,7 @@ The ionospheric radar or data transceiver can be broken down into six components
 
 We assume that items #1, #2 and #3 are common to most radar hardware choices.
 
-#4 and #5 are driven by RF instantaneous bandwidth. 
+ #4 and #5 are driven by RF instantaneous bandwidth. 
 Many commercial SDRs are rightfully designed for >> 10 MHz instantaneous bandwidth (driven by need to work directly as a cellular, Bluetooth, Wifi or high resolution radar transceiver). 
 In distinction, we need << 1 MHz instantaneous bandwidth to avoid every participant needing an experimental license. Current regulatory structures may make using more than about 10 kHz instantaneous bandwidth on a widespread basis more challenging. 
 
