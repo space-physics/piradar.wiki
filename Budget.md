@@ -19,7 +19,7 @@ However, the $1200 price point doesn't allow for widespread deployment.
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
 Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL | 35 + 50 + 0 = $85
-Rpi 3     | RTL2382+upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 50 + 50 = $135
+Rpi 3     | RTL2382+upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 50 + (10+40) = $135
 Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
 NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
