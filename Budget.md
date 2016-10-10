@@ -23,6 +23,8 @@ Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
 NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
 
+This table didn't include filter pricing, since filters will cost less than these parts and will be common to all topologies.
+
 ## Example Configurations
 A question with using Rpi or Beaglebone with SDR is does it have enough CPU to do a loopback test?
 
