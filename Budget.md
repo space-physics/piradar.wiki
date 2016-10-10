@@ -13,12 +13,19 @@ We assume that items #1, #2 and #3 are common to most radar hardware choices.
 Many commercial SDRs are rightfully designed for >> 10 MHz instantaneous bandwidth (driven by need to work directly as a cellular, Bluetooth, Wifi or high resolution radar transceiver). 
 In distinction, we need << 1 MHz instantaneous bandwidth to avoid every participant needing an experimental license. Current regulatory structures may make using more than about 10 kHz instantaneous bandwidth on a widespread basis more challenging. 
 
-Here are a few choices for #4-#6 vs. cost
+Here are a few choices for #4-#6 vs. cost. The last line, the NUC with B200 is one we "know" would work from prior experiments. 
+However, the $1200 price point doesn't allow for widespread deployment.
 
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
-Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL | 35+50+0 = $85
+Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL | 35 + 50 + 0 = $85
+Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
-NUC / i5  | HackRF One | HackRF One  |   520 + 324 + 324 = $1168
+NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
+
+## Example Configurations
+A question with using Rpi or Beaglebone with SDR is does it have enough CPU to do a loopback test?
 
 [Project for Raspberry Pi running HackRF](https://github.com/crescentvenus/WALB) -- but could an Rpi3 run 2 HackRFs simultaneously or one HackRF and one RTL2832 simultaneously?
+
+[Descripton of BeagleBone Black with Ettus B200](https://discourse.criticalengineering.org/t/howto-gsm-base-station-with-the-beaglebone-black-debian-gnu-linux-and-a-usrp/56)
