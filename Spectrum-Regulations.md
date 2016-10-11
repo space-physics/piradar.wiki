@@ -1,4 +1,5 @@
-In the countries of initial interest (middle, subauroral and auroral northern latitudes) there is general amateur radio spectrum availability in the wavelength bands: 160, 75, and 40 meters. 
+In the countries of initial interest (middle, subauroral and auroral northern latitudes) there is general amateur radio spectrum availability in the wavelength bands: 160, 75, and 40 meters. These bands are generally available worldwide, with slightly different frequency limits in each country. Some countries allow less than 6 kHz bandwidth, while others (like the US) do not define a specific number in kHz for permitted bandwidth.
+
 The 60 and 30 meter bands are generally quite constrained in bandwidth and regulation.
 
 In the initial implementation, it is *not* necessary to pick a frequency common to all nations, since by design the system is relatively short range.
