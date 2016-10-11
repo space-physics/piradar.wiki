@@ -12,4 +12,5 @@ node parts cost [US$] | 500 | 200
 AC/DC power loss | boots up and runs with no user intervention, regains absolute timestamp within a few minutes via battery-backed RTC or GPS. |
 
 range resolution to first order is ~ c/(2B) where c is speed of light [m/s] and B is instantaneous bandwidth [Hz].
-Thus 10 kHz instantaneous bandwidth ~ 150 km range resolution
+Thus 10 kHz instantaneous bandwidth ~ 15 km range resolution.
+Relevant to [Canadian Amateur Radio Regulations](http://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/sf01226.html#t1), 6 kHz ~ 25 km range resolution
