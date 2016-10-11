@@ -8,7 +8,7 @@ In the initial implementation, it is *not* necessary to pick a frequency common 
 Some [brainstorming on USA regulations](https://www.scivision.co/ionospheric-probing-via-amateur-radio-bands-spectral-regulations-brainstorming/) on spectral regulations vis amateur radio.
 
 * 1.8 - 2.0 MHz
-* 3.5 - 4.0 MHz
+* 3.6 - 4.0 MHz
 * 7.125 - 7.30 MHz
 
 ## Canada
