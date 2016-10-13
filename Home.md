@@ -14,6 +14,10 @@ The waveforms simultaneously measure atmospheric characteristics and contain dat
 [Hysell, Mill, Vierinen](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/epdf) "A multistatic HF beacon network for ionospheric specification in the Peruvian sector" describes a 3-site system comprised of one dual-frequency transmitter using similar coding at 1/2 Watt, and two receiver sites, all synchronized via GPS.
 One of the key factors noted in the work was the immense oversampling of the received signal. 
 
+
+![HF radar echogram](https://www.scivision.co/images/2016/piradar_hysell_echogram.png)
+*HF Radar echogram from JGR May 2016 Hysell et al*
+
 ## PiRadar Project Description
 Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
 System architecture is highly flexible, and nearly any single-board computer may be suitable.
