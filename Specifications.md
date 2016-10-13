@@ -12,6 +12,8 @@ node parts cost [US$] | 500 | 200
 
 AC/DC power loss: must boot up and runs with no user intervention, regains absolute timestamp within a few minutes via battery-backed RTC or GPS.
 
+* let's be sure we understand the difference in measurement fidelity since we only TX, RX single frequency instead of dual-frequency at once as in the [2016 JGR paper](A multistatic HF beacon network for ionospheric specification in the Peruvian sector)
+
 ## Discussion
 
 Radar range resolution to first order is ~ c/(2B) where c is speed of light [m/s] and B is instantaneous bandwidth [Hz].
