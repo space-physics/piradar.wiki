@@ -5,9 +5,14 @@ We propose an inexpensive radar network costing less than $200 per node that cit
 The radar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise waveforms hundreds of kilometers in the shortwave radio bands.
 The waveforms simultaneously measure atmospheric characteristics and contain data relayed to the cloud for offline processing for purposes including:
 
+* improving ionospheric models vis measurements as an alternate or complement to GNSS TEC measurements
 * 4-D imaging of the Earth’s atmosphere/ionosphere
 * data relay from isolated sites (e.g. flood alarm, tracking animals)
 * Solar storm impact detection and quantification
+
+## Prior work
+[Hysell, Mill, Vierinen](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/epdf) "A multistatic HF beacon network for ionospheric specification in the Peruvian sector" describes a 3-site system comprised of one dual-frequency transmitter using similar coding at 1/2 Watt, and two receiver sites, all synchronized via GPS.
+One of the key factors noted in the work was the immense oversampling of the received signal. 
 
 ## PiRadar Project Description
 Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
