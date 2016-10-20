@@ -60,8 +60,10 @@ Fixed-cutoff frequency LPFs are [available for less than $5](http://shop.qrp-lab
 Initially we are interested in the 7 MHz band. 
 When we move to transmitting on multiple bands (say adding 3.5 MHz) we would need to electrically switch between 3.5MHz and 7MHz filters as the 7MHz filter will pass the second harmonic of the 3.5MHz signal.
 
-
 For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.
+
+It has to be a hardware filter because the DDS/PLL (or amplifier) generates the unwanted emissions in hardware due to non-ideal behavior. 
+There is not a practical way to eliminate the spurious emissions in software.
 
 **Power supply:** If a passive unswitched filter, no power supply. If a bandswitched filter, would need a modest power supply.
 
