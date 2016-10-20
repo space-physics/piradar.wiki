@@ -95,6 +95,6 @@ Various straightforward designs have been used in a variety of HF ionospheric sc
 An antenna design simple enough for anyone to construct with basic hand tools is the multiband fan dipole, described in numerous sources including a [1969 SRI report](www.dtic.mil/cgi-bin/GetTRDoc?AD=AD0684938). 
 The [length of this dipole will be adjusted](http://sugili.blogspot.com/2012/11/the-fan-dipole-fence-ffd-multiband.html) to account for being closer to the ground that the original design may have anticipated.
 
-This sort of antenna requires no power source. 
+**Power Supply:** This sort of antenna requires no power source. 
 Although some types of antennas, including some used in HF ionospheric science, do require power for switching or remote tuning, in interest of robustness we would initially focus on passive antenna designs.
 The antenna designs that do require power come with a power injector box that simply screws inline with the existing coax cable.
