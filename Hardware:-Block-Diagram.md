@@ -51,13 +51,16 @@ We will need to consider which parameters we need to modulate (amplitude, phase,
 [§ 97.307(d)](https://www.law.cornell.edu/cfr/text/47/97.307) requires spurious emissions (harmonics are typically the largest spurious emission on unfiltered transmitters) to be suppressed to 43 dB below desired emission.
 This is typically accomplished via a low-pass filter.
 
+Why do need a transmitter filter when a [typical DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) is specified at better than -50 dBc spurious emissions?
+
+1. We may use an amplifier after the DDS that will have inherent non-linearities, creeping above -43 dBc
+2. An unfiltered transmitter can create intermodulation products with other higher-frequency transmitters nearby, leaking into our own receiver (or someone else's) even when the transmitter is off.
+
 Fixed-cutoff frequency LPFs are [available for less than $5](http://shop.qrp-labs.com/LPF).
-Initially we are interested in the 7 MHz band, and so there is a range of frequenies we can use with a given LPF before either:
+Initially we are interested in the 7 MHz band. 
+When we move to transmitting on multiple bands (say adding 3.5 MHz) we would need to electrically switch between 3.5MHz and 7MHz filters as the 7MHz filter will pass the second harmonic of the 3.5MHz signal.
 
-1. we are too close to cutoff frequency (SWR high, power throughput drops)
-2. we are too far below cutoff frequency (harmonics start to leak through filter)
 
-This is a relatively simple issue.
 For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.
 
 **Power supply:** If a passive unswitched filter, no power supply. If a bandswitched filter, would need a modest power supply.
