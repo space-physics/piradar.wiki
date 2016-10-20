@@ -14,11 +14,12 @@ I have broken these out by category to help team parallelization.
 
 ### RF Hardware: design
 
-1. as testing iterates, determine best choices for hardware including
+1. as testing iterates, determine best choices for hardware. Can items 2 and 3 be replaced by Red Pitaya, or item 3 by a DDS?
 2. receiver (bandpass filtering to withstand local MW (0.5-1.7 MHz) transmitters)
-3. TX/RX switching and loopback
-4. transmitter filtering: how to handle 3.5 and 7 MHz vis harmonics (switched LPF probably)
-5. lightning protection: we want to provide some sort of protection from static electricity and nearby lightning discharges or the CPU/PLL will quickly be fried.
+3. transmitter: Onboard Rpi PLL or?
+4. TX/RX switching and loopback
+5. transmitter filtering: how to handle 3.5 and 7 MHz vis harmonics (switched LPF probably)
+6. lightning protection: we want to provide some sort of protection from static electricity and nearby lightning discharges or the CPU/PLL will quickly be fried.
 
 ### Networking
 
