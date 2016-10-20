@@ -18,6 +18,8 @@ One of the key factors noted in the work was the immense oversampling of the rec
 ![HF radar echogram](https://www.scivision.co/images/2016/piradar_hysell_echogram.png)
 *HF Radar echogram from JGR May 2016 Hysell et al*
 
+We believe we can do even better than this at 10% the hardware cost using [http://www.redpitaya.com](Red Pitaya)
+
 ## PiRadar Project Description
 Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
 System architecture is highly flexible, and nearly any single-board computer may be suitable.
