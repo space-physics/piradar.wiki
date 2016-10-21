@@ -11,7 +11,7 @@ The waveforms simultaneously measure atmospheric characteristics and contain dat
 * Solar storm impact detection and quantification
 
 ## Prior work
-[Hysell, Mill, Vierinen](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/epdf) "A multistatic HF beacon network for ionospheric specification in the Peruvian sector" describes a 3-site system comprised of one dual-frequency transmitter using similar coding at 1/2 Watt, and two receiver sites, all synchronized via GPS.
+[Hysell, Milla, Vierinen](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/epdf) "A multistatic HF beacon network for ionospheric specification in the Peruvian sector" describes a 3-site system comprised of one dual-frequency transmitter using similar coding at 1/2 Watt, and two receiver sites, all synchronized via GPS.
 One of the key factors noted in the work was the immense oversampling of the received signal. 
 
 
