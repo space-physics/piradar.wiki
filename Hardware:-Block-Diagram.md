@@ -103,3 +103,13 @@ The [length of this dipole will be adjusted](http://sugili.blogspot.com/2012/11/
 **Power Supply:** This sort of antenna requires no power source. 
 Although some types of antennas, including some used in HF ionospheric science, do require power for switching or remote tuning, in interest of robustness we would initially focus on passive antenna designs.
 The antenna designs that do require power come with a power injector box that simply screws inline with the existing coax cable.
+
+## Red Pitaya Modifications
+from Phil Erickson:
+I have a couple hardware modifications that add something like 10 dB improvement to the receiver performance but I have had no time to test them yet.  These were tested by someone in Russia and involve adding transient suppressors and a 450 ohm to 50 ohm or 9:1 "unun" autotransformer to the input, bypassing the ADC that is provided.  My information is that the need for this impedance transformation is exactly the same one discovered by the FlexRadio people.  Remember the Pitaya is designed as a instrumentation platform (hence the 1 MOhm impedance instead of 50 ohm for RX; you need to make sure to use a 50 ohm through terminator).
+
+I'm about to move to doing phase noise and Allan variance calculations using our Symmetricom test set, both with the onboard oscillator and with a LVDS external oscillator locked to our site standard.  This is being done in conjunction with the HamSCI effort (see hamsci.org ) and I am in frequent contact with Pavel.  It has been quite stable so far.  I think it's a winner for anything <= 50 MHz.  Pavel is working on doing PPS synchronization but it is one of a long list of things to do in his spare time.
+
+Finally, Pavel and I are communicating about ways to do automatic RX BPF and TX LPF switching using a glue chip and these QRP boards:
+
+https://www.qrp-labs.com/ultimatelpf
