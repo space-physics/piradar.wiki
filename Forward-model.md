@@ -25,8 +25,13 @@ http://pavel-demin.github.io/red-pitaya-notes/sdr-transceiver-hpsdr/
 makes a very clean 6 dBm signal out with 85 dBc or better noise close in according to our FieldFox.  
 
 ## Modulation choice
-[FDMA](https://en.wikipedia.org/wiki/Frequency-division_multiple_access) is not practical as a measurement technique, since HF is so jam-packed with signals.
-
+[FDMA](https://en.wikipedia.org/wiki/Frequency-division_multiple_access) is not practical as a measurement technique, since HF is so jam-packed with signals. 
+[TDMA](https://en.wikipedia.org/wiki/Time_division_multiple_access) is also not suitable by itself as the HF transmissions are usually constant or very frequent and unpredictable.
 ![HF spectrogram](https://www.scivision.co/images/2016/HFspectrum.jpg)
 *HF Spectrum from 1..11 MHz by Alexandru Csete*
- 
+
+This leaves [CDMA](https://en.wikipedia.org/wiki/Code_division_multiple_access), the method employed by this system. 
+Unsynchronized transmissions appear as noise to other stations and non-CDMA users.
+We could synchronize our transmissions as well if there is an advantage for our specific purposes that justify it, but for now we use unsynchronized CDMA.
+Given the CPU processing constraints, TDMA with CDMA might be used (each station takes a turn to transmit).
+CDMA also protects us from narrowband powerful transmitters that may be as much as 100 million times stronger than our transmitter.
