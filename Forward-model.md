@@ -24,3 +24,9 @@ https://github.com/pavel-demin/red-pitaya-notes/blob/master/projects/sdr_transce
 http://pavel-demin.github.io/red-pitaya-notes/sdr-transceiver-hpsdr/
 makes a very clean 6 dBm signal out with 85 dBc or better noise close in according to our FieldFox.  
 
+## Modulation choice
+[FDMA](https://en.wikipedia.org/wiki/Frequency-division_multiple_access) is not practical as a measurement technique, since HF is so jam-packed with signals.
+
+![HF spectrogram](https://www.scivision.co/images/2016/HFspectrum.jpg)
+*HF Spectrum from 1..11 MHz by Alexandru Csete*
+ 
