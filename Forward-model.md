@@ -1,0 +1,26 @@
+A forward model is how we choose to represent the physical world in the simulation space and ultimately in the data inversion algorithm.
+
+## Ground clutter
+Because an NVIS antenna is low to the ground, the majority of the energy is directed skyward. 
+A [Canadian military report](http://www.dtic.mil/dtic/tr/fulltext/u2/a359266.pdf) has examples of range-doppler plots with ionospheric returns mixed with clutter. 
+Their goal was actually to detect objects on the surface using ground waves, and we are using different waveforms, so our radar signal environment is different.
+
+## Radar waveform
+Juha has sent along code for this previously, a pseudorandom phase modulated signal.
+Looks like there are functions for generating arbitrary continous waveforms, and acquiring on trigger:
+
+http://libdoc.redpitaya.com/rp_8h.html
+
+There is also a sdr fpga image developed by Pavel Demin. 
+It has all of components we need, a DDC and DUC, on two channels. 
+
+The software by default connects to an external computer, so that HAM radio people can use their windows software. 
+However, one could modify the TCP server and build a native red pitaya library to generate waveforms and to record downconverted data. 
+Adding triggering would require some fpga engineering. 
+
+https://github.com/pavel-demin/red-pitaya-notes/blob/master/projects/sdr_transceiver/server/sdr-transceiver.c
+
+
+http://pavel-demin.github.io/red-pitaya-notes/sdr-transceiver-hpsdr/
+makes a very clean 6 dBm signal out with 85 dBc or better noise close in according to our FieldFox.  
+
