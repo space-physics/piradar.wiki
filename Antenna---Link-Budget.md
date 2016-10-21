@@ -7,6 +7,15 @@ Considering cross dipoles to improve RX/TX isolation and allow for X/O propagati
 ## Passive Antenna Design
 To enable schools and laypersons to construct their own antennas using simple hand tools and locally-sourced, even salvaged materials, a passive multiband antenna design is proposed.
 
+### broadband dipole
+Here's one other possible design for an antenna. 
+Not very efficient, but fairly broad band, and cheap to buy off the shelf. 
+Could be probably manufactured for a fraction of the purchase cost, as we don't need to handle 1 kW of transmit power. 
+
+http://www.packetradio.com/t2fd.htm
+
+
+
 ### Multiband fan dipole
 The multiband fan dipole, described in numerous sources including a [1969 SRI report](www.dtic.mil/cgi-bin/GetTRDoc?AD=AD0684938) is one such simple passive design.
 The [length of this dipole will be adjusted](http://sugili.blogspot.com/2012/11/the-fan-dipole-fence-ffd-multiband.html) to account for being closer to the ground that the original design may have anticipated.
