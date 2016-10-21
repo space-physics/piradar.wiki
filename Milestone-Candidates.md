@@ -4,7 +4,7 @@ I have broken these out by category to help team parallelization.
 
 ### RF Hardware: testing
 
-1. Replicate Haystack jitter tests (Raspberry Pi, RTL2832-based receiver)
+1. Replicate Haystack jitter tests (Raspberry Pi, RTL2832-based receiver). The same first step applies to the RP. We need to verify that we can transmit a pseudorandom binary phase coded waveform in a continuous manner, and also that you can record this waveform in complex baseband format. This can be accomplished e.g., using a loopback recording that repeats the transmit sequence for a few hours. If TX and RX stay in sync and the RX is on baseband, then things look good for radar. Having a way to lock the system to a global reference using e.g., GPS would allow the system to work as a radar network. 
 2. Understand source of jitter--will it be easier to use external PLL/DDS?
 3. Implement jitter fix (code or hardware)
 4. Generate simple metric of data bandwidth vs. SNR in AWGN (should reasonably match theory)
