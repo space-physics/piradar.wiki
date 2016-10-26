@@ -4,6 +4,8 @@ The 60 and 30 meter bands are generally quite constrained in bandwidth and regul
 
 In the initial implementation, it is *not* necessary to pick a frequency common to all nations, since by design the system is relatively short range.
 
+For high-resolution geoscience applications, we have an experimental license allowing broadband waveforms--other countries have such licenses available too as used in numerous other HF radars around the world.
+
 ## USA
 Some [brainstorming on USA regulations](https://www.scivision.co/ionospheric-probing-via-amateur-radio-bands-spectral-regulations-brainstorming/) on spectral regulations vis amateur radio.
 
