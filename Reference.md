@@ -9,6 +9,24 @@
 
 [DDS app note](http://www.thinksrs.com/downloads/PDFs/ApplicationNotes/DDS.pdf)
 
+Possibly a really good reference book for this project w.r.t. ionosphere:
+http://www.agentschaptelecom.nl/sites/default/files/near_vertical_incidence_skywave_-_interaction_of_antenna_and_propagation_mechanism.pdf
+* Sec 2.2.5, 2.4 NVIS Propagation modeling
+* Fig 2.7: NVIS amplitude fading (in any communications model, there is an amplitude fading factor vs. time like this)
+* Sec. 2.5: references to multiple kbps NVIS channels using narrowband modulation
+* Sec 5.3: NVIS antenna performance
+* Chap. 8: advantages of using 2 NVIS antennas and 2 simultaneous receivers (such as Red Pitaya has) ~ 10 dB   Fig. 8.10
+* It appears they were interested in 16kbps in a 3kHz channel (most modems do perhaps 300-1200 bps in such a channel)
+
+Masters Thesis 2012 using NVIS in Middle East (Fig 3.6 shows stations) -- gives a lot of general info, for your background reference.
+https://www.scbaghdad.edu.iq/library/Astronomy/MS.C/2012/Studying%20MUF%20&%20FOT%20Parameter%20Variations.pdf
+
+
+Measurements in Scandanavia using narrowband 75bps - 2400bps STANAG 4285 modems -- reference to what's possible for emergency communications using classical techniques
+http://onlinelibrary.wiley.com/doi/10.1029/2000RS002547/pdf
+ 
+http://www.agentschaptelecom.nl/sites/default/files/2015_-_witvliet_-_nvis_elev_angles_and_ant_height_-_ieee_apm.pdf
+
 
 ## Competing system technology 
 
