@@ -1,5 +1,11 @@
 A forward model is how we choose to represent the physical world in the simulation space and ultimately in the data inversion algorithm.
 
+## Ionosphere
+We started off using [IRI and Appleton disperson](https://github.com/scienceopen/pyiri90) as a first look at reflectivity of the ionosphere as a function of (time,location,altitude,frequency,solar conditions). 
+This is a climatological model capturing median slow time behavior.
+
+Initially we use the Rayleigh fading model as a first pass at fast-time channel impairments. Better models will be incorporated as the project progresses
+
 ## Ground clutter
 Because an NVIS antenna is low to the ground, the majority of the energy is directed skyward. 
 A [Canadian military report](http://www.dtic.mil/dtic/tr/fulltext/u2/a359266.pdf) has examples of range-doppler plots with ionospheric returns mixed with clutter. 
