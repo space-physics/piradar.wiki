@@ -1,6 +1,11 @@
-## Background on aeronomy radars
-We propose a dense network of dual-mission HF radars costing 95% less than contemporary radar nodes.
-Our nodes simultaneously probe the ionosphere and relay data.
+We propose a dense network of dual-mission HF radars costing 95% less than contemporary radar nodes. 
+Our nodes add the the capability of simultaneously:
+
+1. probing the ionosphere with 1-25 km range resolution
+2. Relay data over the horizon at 1-20+ kpbs rates 
+
+This capability enables deployment of networks dense and distributed enough to make real-time 3-D images of the ionosphere at a cost far less than traditional single-site radars.
+
 Each radar node will cost $200 for standard resolution/bandwidth nodes and $400 for high resolution/bandwidth nodes.
 This is a price point that citizen scientists and primary school science classes can build and deploy.
 The radar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise waveforms hundreds of kilometers in the shortwave radio bands.
