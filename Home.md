@@ -29,3 +29,10 @@ One of the key factors noted in the work was the immense oversampling of the rec
 
 ![HF radar echogram](https://www.scivision.co/images/2016/piradar_hysell_echogram.png)
 *HF Radar echogram from JGR 2016 [A multistatic HF beacon network for ionospheric specification in the Peruvian sector](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/abstract). Color ~ Doppler shift*
+
+## Humanitarian motivation:
+* BU Engineers without Borders did a clever project in Naluja, Zambia using long-range line of sight transmission of microwave signals.
+* In mountainous rural regions, line-of-sight links are difficult to impossible due to topology. Regions in Afghanistan, Nepal, Tibet, et al. or even Colorado -- PiRadar can communicate clinic info, landslide detectors, dam overflow detectors, etc.
+* Sometimes a landslide blocks a river say in rural China or Nepal. No one knows about it, and some hours or days later the natural dam breaks through and washes a village away with virtually no warning.
+* Aberfan disaster in Wales. There was only 90 seconds of time from start to finish due to the direct impact of the landslide (not an overflow, just the dirt itself). Still, 90 second warning could have many lives.
+* [Northern California](http://blogs.agu.org/landslideblog/2016/09/07/culvert/) a drain plugged, leading to large damage through a sequence of events. ( no cellular coverage in that large area)
