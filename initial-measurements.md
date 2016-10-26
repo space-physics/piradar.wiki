@@ -1,3 +1,7 @@
+## PiRadar Project Description
+Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
+Implicit in that is the ability for the Raspberry Pi 3 to transmit medium-bandwidth data over HF.
+
 ## measured performance of concept test
 Initial testing showed 20 ms jitter on transmit waveforms with Raspberry Pi PLL--need to reduce this by at least one order of magnitude to get useful radar resolution.
 
