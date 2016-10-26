@@ -28,4 +28,4 @@ Each $200 open-source PiRadar node contributes to:
 One of the key factors noted in the work was the immense oversampling of the received signal, implying that a much more modest SDR might be used.
 
 ![HF radar echogram](https://www.scivision.co/images/2016/piradar_hysell_echogram.png)
-*HF Radar echogram from JGR 2016 [A multistatic HF beacon network for ionospheric specification in the Peruvian sector](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/abstract)*
+*HF Radar echogram from JGR 2016 [A multistatic HF beacon network for ionospheric specification in the Peruvian sector](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/abstract). Color ~ Doppler shift*
