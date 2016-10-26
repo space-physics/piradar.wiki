@@ -26,9 +26,3 @@ Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable
 Implicit in that is the ability for the Raspberry Pi 3 to transmit medium-bandwidth data over HF.
 
 The open-source radar system will be documented and described sufficient for a “Hackaday” type article enabling citizen scientists and school teachers to build and deploy their own.
-
-## Competing/Complementary systems
-The PiRadar system has two primary functions
-
-1. data transceiver-long range (> 100 km) broadband HF data. One-way or two-way to end nodes, mesh relay in the middle.
-2. ionospheric radar-probe with range resolution of 1-25km depending on PiRadar model.
