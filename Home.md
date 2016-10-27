@@ -1,11 +1,13 @@
 We propose a dense network of dual-mission HF radars costing $200 -- PiRadar costs 95% less than contemporary radar nodes using the latest COTS SDR technology, simultaneously:
 
-1. probing the ionosphere with 1-25 km range resolution
+1. polarization-sensitive ionosphere probing with 1-25 km range resolution  (dual-channel TX and dual-channel RX)
 2. relaying data over the horizon at 1-20+ kpbs rates 
 
 This capability enables deployment of networks dense and distributed enough to make real-time 3-D images of the ionosphere at a cost far less than traditional single-site radars.
 
-Each PiRadar node will cost $200 for standard resolution/bandwidth nodes and $400 for high resolution/bandwidth nodes.
+Each PiRadar node will cost 
+* $200 for standard resolution/bandwidth nodes (single TX, single RX)
+* $400 for high resolution/bandwidth polarization-sensitive nodes (dual TX, dual RX)
 This is a price point that citizen scientists and primary school science classes can build and deploy.
 The PiRadar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise CDMA waveforms hundreds of kilometers in the shortwave radio bands.
 PiRadar waveforms simultaneously measure ionospheric characteristics and contain data relayed through the mesh to other nodes or to internet destinations. 
