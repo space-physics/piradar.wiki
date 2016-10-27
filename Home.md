@@ -14,7 +14,7 @@ This is a price point that citizen scientists and primary school science classes
 The PiRadar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise CDMA waveforms hundreds of kilometers in the shortwave radio bands.
 PiRadar waveforms simultaneously measure ionospheric characteristics and contain data relayed through the mesh to other nodes or to internet destinations. 
 
-Each $200 open-source PiRadar node contributes to:
+Each open-source PiRadar node contributes to:
 
 * improving ionospheric models via measurements as an alternate or complement to GNSS TEC measurements
 * 4-D imaging of the Earth’s atmosphere/ionosphere
