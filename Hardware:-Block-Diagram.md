@@ -1,5 +1,8 @@
 ## Block diagram
 
+![Red Pitaya Radar block diagram](https://www.scivision.co/images/2016/pitaya-radar-block-diagram.svg)
+*Red Pitaya Radar block diagram*
+
 ![Radar conceptual block diagram](https://www.scivision.co/images/2016/piradar_block.svg)
 *Radar conceptual block diagram*
 
