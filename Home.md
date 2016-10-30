@@ -1,3 +1,5 @@
+[Executive Summary](https://www.scivision.co/pi-radar/)
+
 We propose a dense network of dual-mission HF radars costing $200 -- PiRadar costs 95% less than contemporary radar nodes using the latest COTS SDR technology, simultaneously:
 
 1. polarization-sensitive ionosphere probing with 1-25 km range resolution
