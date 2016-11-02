@@ -1,35 +1,52 @@
-## Milestone candidates
 Please feel free to edit.
 I have broken these out by category to help team parallelization.
 
-### RF Hardware: testing
+### RF Signal Generation and Reception (getting signal to/from ionosphere)
+GNU Radio is a possible software solution. Consider the imminent need to have transmit and receive referenced to 1 PPS from GPS. [GNU Radio is an easier way to access the FPGA, ADC and DAC](http://pavel-demin.github.io/red-pitaya-notes/)
 
-1. Replicate Haystack jitter tests (Raspberry Pi, RTL2832-based receiver). The same first step applies to the RP. We need to verify that we can transmit a pseudorandom binary phase coded waveform in a continuous manner, and also that you can record this waveform in complex baseband format. This can be accomplished e.g., using a loopback recording that repeats the transmit sequence for a few hours. If TX and RX stay in sync and the RX is on baseband, then things look good for radar. Having a way to lock the system to a global reference using e.g., GPS would allow the system to work as a radar network. 
-2. Understand source of jitter--will it be easier to use external PLL/DDS?
-3. Implement jitter fix (code or hardware)
-4. Generate simple metric of data bandwidth vs. SNR in AWGN (should reasonably match theory)
-5. Build second/third units for field test
-6. Initial deployment to other site(s) (Haystack, UNH) for data throughput vs. ionospheric conditions testing. Attempt ionospheric radar.
-7. Based on measured data throughput and radar, update specifications/expectations for overall system.
+1. Transmit a pseudorandom continuous phase modulated waveform with 100 kHz bandwidth centered at 3.7 MHz
+2. Receive this waveform at 3.7 MHz with 100 kHz bandwidth, DDC to complex baseband format. 
+3. Generate simple metric of data bandwidth vs. SNR and bandwidth in AWGN (should reasonably match theory)
 
-### RF Hardware: design
+### Data recording (saving signals for short & long term)
 
-1. as testing iterates, determine best choices for hardware. Can items 2 and 3 be replaced by Red Pitaya, or item 3 by a DDS?
-2. receiver (bandpass filtering to withstand local MW (0.5-1.7 MHz) transmitters)
-3. transmitter: Onboard Rpi PLL or?
-4. TX/RX switching and loopback
-5. transmitter filtering: how to handle 3.5 and 7 MHz vis harmonics (switched LPF probably)
-6. lightning protection: we want to provide some sort of protection from static electricity and nearby lightning discharges or the CPU/PLL will quickly be fried.
+1. assuming we'll use USB hard drives with powered USB hub--is there any issue with this? What format to use on hard drives?
+2. Record complex baseband signal to external hard drive in https://github.com/ryanvolz/digital_rf format
 
-### Networking
+### FPGA timing track (sending/receiving the signals with accurate timing):
+**Note that this part has to work well or the rest of the radar doesn't work -- this is key project-wide blocker**
 
-1. Is a simple method quick to implement for field testing?
-2. with your chosen method, verify at what data throughput it will break down for 2-hop scenario
-3. update system expecations/specifications based on those results
-4. document/verify it's easy to add new nodes, and that system doesn't collapse if alternate path is available.
+1. figure out how to use 1 PPS to trigger noise sequence transmission.
+2. trigger receiver off of 1 PPS or mark receive samples with 1 PPS ticks
 
-These tests might be accomplished with a packet-loss simulator, even in loopback.
+### Processing track (working with signals on node):
+Given just-released limited availability of Red Pitaya, we can use a Raspberry Pi as a substitute for the Red Pitaya CPU when considering what we can do. 
+Raspberry Pi is so cheap that we could even include a Raspberry Pi at each site (along with Red Pitaya for a helper processor if we needed to.
 
-### Sync hardware
+1. working with already recorded data and http://www.atmos-meas-tech.net/9/829/2016/ what can we process onboard the Red Pitaya given limited CPU/RAM? Can we obtain this already recorded data? Just one or two examples is all we need.
+2. a first data reduction step is tagging obviously interesting data. Let's discuss with Juha et al about what are obviously interesting metrics. This data can then be flagged for long-term retention or priority over-the-air download or alerting.
 
-1. in concert with RF hardware tests, be sure your RF hardware can correctly handle the 1 PPS from the GPS, and that the node clocking esp. RF generation is actually based on 1 PPS absolute timing
+## Future (the radar has to work first)
+
+### Filter track (cleaning up the signal):
+to meet regulatory constraints and as good engineering practice, we filter the output
+
+1. the Red Pitaya (or other transmitter) will have 10 - 100 mW of power in the 1-10 MHz range. How can we low pass filter this signal
+2. does the Red Pitaya make in-band noise (adjacent to desired signal)?  If so, can we shape or predistort the waveform to not bother neighboring users of the spectrum?
+
+
+### Network track (getting data to/from nodes):
+These tests might be accomplished with iperf and a packet-loss simulator, even in loopback.
+
+1. find/test off-the-shelf network algorithms, simulating high packet loss and latency https://openmesh.wordpress.com/2011/01/30/a-list-of-open-source-ad-hoc-network-and-routing-protocolsplatforms/
+2. find off the shelf algorithm for connecting mesh-network to Amazon AWS
+3. with your chosen method, verify at what data throughput it will break down for 2-hop scenario
+4. update system expectations/specifications based on those results
+5. document/verify it's easy to add new nodes, and that system doesn't collapse if alternate path is available.
+
+
+## Testing guidelines
+After first unit is proven, build second/third units for field test
+
+1. Initial deployment to other site(s) (Haystack, UNH) for data throughput vs. ionospheric conditions testing. Attempt ionospheric radar.
+2. Based on measured data throughput and radar, update specifications/expectations for overall system.
