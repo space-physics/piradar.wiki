@@ -13,14 +13,12 @@ We assume that items #1, #2 and #3 are common to most radar hardware choices.
 Many commercial SDRs are rightfully designed for >> 10 MHz instantaneous bandwidth (driven by need to work directly as a cellular, Bluetooth, Wifi or high resolution radar transceiver). 
 In distinction, we need << 1 MHz instantaneous bandwidth to avoid every participant needing an experimental license. Current regulatory structures may make using more than about 10 kHz instantaneous bandwidth on a widespread basis more challenging. 
 
-Here are a few choices for #4-#6 vs. cost. The last line, the NUC with B200 is one we "know" would work from prior experiments. 
-However, the $1200 price point doesn't allow for widespread deployment.
+Here are a few choices for #4-#6 vs. cost.
 
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
-Rpi 3     | RTL2382+upconverter | BCM2835 on-CPU PLL | 35 + 50 + 0 = $85
-Rpi 3     | RTL2382+upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 50 + (10+40) = $135
-Red Pitaya | - | - | $330
+Red Pitaya | - | - | $166
+Rpi 3     | RTL2382+ 2xupconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
 Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
 NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
