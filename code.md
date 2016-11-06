@@ -30,11 +30,11 @@ We will have to cache processed results for as much as 3 days due to diurnal var
 On-site archival storage is beneficial, since we may later realize there is better processing that can be done, or for some fantastic event we just want all the data we can get.
 
 *assuming 200 kB/sec in table below*
-
-medium | storage [GB] | storage [days] | cost USD
--------|--------------|----------------|----------
-micro SD | 200 | 11 | 70
-USB HDD | 8000 | 462 | 250
+ 
+medium | storage [GB] | storage [days] | cost [USD] | cost/day [USD]
+-------|--------------|----------------|----------|------
+micro SD | 200 | 11 | 70 | 6.36
+USB HDD | 8000 | 462 | 250 | 0.54
 
 ### SD card lifecycle
 Let's assume 1000 complete writes for simplicity.
