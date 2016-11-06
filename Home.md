@@ -1,16 +1,13 @@
 [Executive Summary](https://www.scivision.co/pi-radar/)
 
-We propose a dense network of dual-mission HF radars costing $200 -- PiRadar costs 95% less than contemporary radar nodes using the latest COTS SDR technology, simultaneously:
+We propose a dense network of dual-mission HF radars costing $300 -- PiRadar costs 95% less than contemporary radar nodes using the latest COTS SDR technology, simultaneously:
 
 1. polarization-sensitive ionosphere probing with 1-25 km range resolution
 2. relaying data over the horizon at 1-20+ kpbs rates 
 
 This capability enables deployment of networks dense and distributed enough to make real-time 3-D images of the ionosphere at a cost far less than traditional single-site radars.
 
-Each PiRadar node will cost 
-
-* $200 for standard resolution/bandwidth nodes (single TX, single RX)
-* $400 for high resolution/bandwidth polarization-sensitive nodes (dual TX, dual RX)
+Each PiRadar node will cost about $300 for the basic hardware, enabling high resolution/bandwidth polarization-sensitive nodes (dual TX, dual RX)
 
 This is a price point that citizen scientists and primary school science classes can build and deploy.
 The PiRadar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise CDMA waveforms hundreds of kilometers in the shortwave radio bands.
@@ -25,9 +22,8 @@ Each open-source PiRadar node contributes to:
 * Ground-based GPS time-transfer and location service alternative
 
 ## Enabling technologies
-1. High resolution radar/broadband data: Red Pitaya SDR dual-channel RX/TX v1.1 came to market Fall 2016 for $240 
-2. standard resolution radar/data: Raspberry Pi 3 $35 with onboard PLL and $20 RTL2832 receiver
-3. Spread spectrum / CDMA resiliently trades instantaneous RF bandwidth for SNR like GPS does using Shannon-Hartley Theorem:  C=B*log_2(1+S/N)  where B is bandwidth and C is channel data capacity.
+1. High resolution radar/broadband data: Red Pitaya SDR dual-channel RX/TX v1.1 came to market October 2016 for 149 Euro ($166) educational pricing
+2. Spread spectrum / CDMA resiliently trades instantaneous RF bandwidth for SNR like GPS does using Shannon-Hartley Theorem:  C=B*log_2(1+S/N)  where B is bandwidth and C is channel data capacity.
 
 ## Prior work
 [Hysell, Milla, Vierinen "A multistatic HF beacon network for ionospheric specification in the Peruvian sector"](http://onlinelibrary.wiley.com/doi/10.1002/2016RS005951/epdf) describes a 3-site system comprised of one dual-frequency transmitter using similar coding at 1/2 Watt, and two receiver sites, all synchronized via GPS.
