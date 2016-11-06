@@ -17,7 +17,7 @@ Here are a few choices for #4-#6 vs. cost.
 
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
-Red Pitaya | - | - | $166
+[Red Pitaya](http://www.redpitaya.com) | dual,onboard | dual,onboard | $166
 Rpi 3     | RTL2382+ 2xupconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
 Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
