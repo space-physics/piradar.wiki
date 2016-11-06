@@ -18,9 +18,9 @@ Here are a few choices for #4-#6 vs. cost.
 processor | receiver | transmitter | subtotal cost
 ----------|----------|-------------|--------------
 [Red Pitaya](http://www.redpitaya.com) | dual,onboard | dual,onboard | $166
-Rpi 3     | RTL2382+ 2xupconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
+Rpi 3     | RTL2382+ 2x upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
 Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
-NUC / i5  | RTL2382+upconverter | HackRF One | 520 + 50 + 324 = $894
+NUC / i5  | RTL2382 + 2x upconverter | HackRF One | 520 + 2*50 + 324 = $944
 NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
 
 This table didn't include filter pricing, since filters will cost less than these parts and will be common to all topologies. GPS is also not included here since it's common to all architectures.
