@@ -54,6 +54,34 @@ time.
 * [Aurorasaurus](http://aurorasaurus.org) actually for optical
 measurements, but has great citizen use and visualization.
 
+---------------------------------------------------
+Reference for Raspberry Pi that we didn't use
+### examples of various PiRadar transmit
+
+[example setup and code](/raspberry-pi-onboard-radio-iq-transmit-capabilities/)[rpitx code](https://github.com/F5OEO/rpitx) is capable of IQ modulation (amplitude and phase modulation real & imaginary), via PWM.
+Even if we don't use the Rpi PLL, maybe [this code](https://github.com/F5OEO/rpitx/blob/master/src/RpiTx.c) provides clues as to IQ modulation via PWM.
+
+Perhaps a $20 RTL2832-based USB receiver can do the job.
+[SpyVerter](http://www.rtl-sdr.com/review-of-the-spyverter-upconverter/) costs $49 and is said to be of good quality (but good enough for this project w.r.t. jitter?).
+If the receiver doesn't have the frequency range you want to listen in, you can use an upconverter to get in range (e.g. filter and mixer).
+
+### Upconverter
+This may be implemented as a fixed-frequency oscillator, bandpass filter, and mixer.
+Here is an [integrated RTL2832](http://www.zao.jp/radio/soft66rtl/soft66q.php) with convertor etc. for under $50 covering 3 kHz to 1.7 GHz.
+You can find [several more](http://www.rtl-sdr.com/tag/upconverter/) integrated and modular frequency convertor solutions.
+
+
+One of the first things to tackle is whether it's wiser to just use a PLL or DDS chip that can talk to any singleboard computer, perhaps using an eval kit.
+Although it does seem cool to use the built-in Raspberry Pi PLL, there are also upsides to not being dependent on one piece of hardware that could change at any time.
+
+Synthesizers choices would be along the lines of:
+
+* [AD9834](http://www.digikey.com/catalog/en/partgroup/ad9834-ad9838/9595) $10 chip up to 75 MHz center frequency, DDS arbitrary modulation, [AD9834 eval board](http://www.analog.com/media/en/technical-documentation/user-guides/UG-266.pdf) under $100.
+
+We will need to consider which parameters we need to modulate (amplitude, phase, frequency) with our psuedonoise waveform.
+
+
+
 ## Example Configurations that we DIDN'T use
 A question with using Rpi or Beaglebone with SDR is does it have enough CPU to do a loopback test?
 
