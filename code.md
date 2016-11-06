@@ -1,13 +1,8 @@
 [Python Raspberry Pi radar transmit code](https://github.com/scienceopen/piradar)
 This is a very basic test to see what the CPU could handle--generating and transmitting a live RF waveform.
 Juha did additional testing and found timing glitches that could be due to the non-deterministic Debian OS.
+In Oct. 2016 the Red Pitaya came to market with far better specs than Raspberry Pi-based radar for less cost and so we shifted to Red Pitaya
 
-Consider potential difficulties associated with forward coding to work around timing glitches.
-
-[rpitx code](https://github.com/F5OEO/rpitx) is capable of IQ modulation (amplitude and phase modulation real & imaginary), via PWM.
-Even if we don't use the Rpi PLL, maybe [this code](https://github.com/F5OEO/rpitx/blob/master/src/RpiTx.c) provides clues as to IQ modulation via PWM.
-
-* Is phase modulation alone enough?
 
 <figure>
 <img src="https://www.scivision.co/images/2016/piradar_pm.png" alt="phase modulation spectrum for Raspberry Pi radar">
