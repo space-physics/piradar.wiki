@@ -7,7 +7,7 @@ We propose a dense network of dual-mission HF radars costing $300 -- PiRadar cos
 
 This capability enables deployment of networks dense and distributed enough to make real-time 3-D images of the ionosphere at a cost far less than traditional single-site radars.
 
-Each PiRadar node will cost about $300 for the basic hardware, enabling high resolution/bandwidth polarization-sensitive nodes (dual TX, dual RX). Inexpensive storage means the PiRadar can be deployed and left unattended for years, relaying the most important data over the air while retaining a large long-term database.
+Each PiRadar node will cost about $300 for the basic hardware, enabling high resolution/bandwidth polarization-sensitive nodes (dual TX, dual RX). Inexpensive USB HDD data storage means the PiRadar can be deployed and left unattended for years, relaying the most important data over the air while retaining a large long-term database.
 
 This is a price point that citizen scientists and primary school science classes can build and deploy.
 The PiRadar nodes work together as an infrastructure-less self-organizing network, transmitting pseudonoise CDMA waveforms hundreds of kilometers in the shortwave radio bands.
