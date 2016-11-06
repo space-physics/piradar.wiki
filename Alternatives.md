@@ -23,10 +23,9 @@ These radios take the approach of using a frequency synthesizer and IQ mixer for
 By distinction, our application requires only several MHz of frequency agility and < 1 MHz bandwidth. 
 It is possible that we can omit the IQ mixer and external DACs and simply modulate the frequency synthesizer itself, saving a great deal of cost and complexity.
 
-To do so probably requires a microprocessor or FPGA to clock in the preprogrammed modulation sequence.
-The AD9834 eval board has a Blackfin MPU enabling control and modulation.
+To do so probably requires a microprocessor or FPGA to clock in the pre-programmed modulation sequence.
+The AD9834 eval board has a Blackfin MPU enabling control and modulation if we used the Raspberry Pi -- but the Red Pitaya is cheaper than using Rpi and has much better specs.
 
-* the [Red Pitaya](http://redpitaya.com/) is a new SDR with onboard CPU and FPGA and ~ 50 MHz bandwidth. It is currently priced at $240 for the bare board.
 
 ## Why not standard amateur radio gear?
 Normal COTS amateur radio gear struggles to [pass more than about 2.5 kHz instantaneous bandwidth](http://www.nu9n.com/essb_ready_rigs.html) with reasonable amplitude flatness. 
