@@ -1,3 +1,12 @@
+
+processor | receiver | transmitter | subtotal cost
+----------|----------|-------------|--------------
+[Red Pitaya](http://www.redpitaya.com) | dual,onboard | dual,onboard | $166
+Rpi 3     | RTL2382+ 2x upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
+Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
+NUC / i5  | RTL2382 + 2x upconverter | HackRF One | 520 + 2*50 + 324 = $944
+NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
+
 The ionospheric radar or data transceiver can be broken down into six components:
 
 1. antenna: suitable for NVIS. For this list, we include impedance matching with antenna.
@@ -13,15 +22,7 @@ We assume that items #1, #2 and #3 are common to most radar hardware choices.
 Many commercial SDRs are rightfully designed for >> 10 MHz instantaneous bandwidth (driven by need to work directly as a cellular, Bluetooth, Wifi or high resolution radar transceiver). 
 In distinction, we need << 1 MHz instantaneous bandwidth to avoid every participant needing an experimental license. Current regulatory structures may make using more than about 10 kHz instantaneous bandwidth on a widespread basis more challenging. 
 
-Here are a few choices for #4-#6 vs. cost.
-
-processor | receiver | transmitter | subtotal cost
-----------|----------|-------------|--------------
-[Red Pitaya](http://www.redpitaya.com) | dual,onboard | dual,onboard | $166
-Rpi 3     | RTL2382+ 2x upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
-Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
-NUC / i5  | RTL2382 + 2x upconverter | HackRF One | 520 + 2*50 + 324 = $944
-NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
+The table above shows a few choices for #4-#6 vs. cost.
 
 This table didn't include filter pricing, since filters will cost less than these parts and will be common to all topologies. GPS is also not included here since it's common to all architectures.
 
