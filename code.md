@@ -1,8 +1,5 @@
-[PiRadar transmit code](https://github.com/scienceopen/piradar)
-This is a very basic test to see what the CPU could handle--generating and transmitting a live RF waveform.
-Juha's testing found timing glitches with the Raspberry Pi transmitted signal probably due to the non-deterministic Debian OS.
-
-In Oct. 2016 the Red Pitaya came to market with far better specs than Raspberry Pi-based radar for less cost and so we shifted to Red Pitaya.
+[PiRadar code](https://github.com/scienceopen/piradar)
+This code generates and decodes PiRadar waveforms.
 
 
 <figure>
