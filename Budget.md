@@ -1,14 +1,7 @@
 
-processor | receiver | transmitter | subtotal cost
-----------|----------|-------------|--------------
-[Red Pitaya](http://www.redpitaya.com) | dual,onboard | dual,onboard | $166
-Rpi 3     | RTL2382+ 2x upconverter | [AD9834 DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) + MPU | 35 + 2*50 + (10+40) = $185
-Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
-NUC / i5  | RTL2382 + 2x upconverter | HackRF One | 520 + 2*50 + 324 = $944
-NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
-
 module | description | subtotal cost
--------|-------------|--------------
+----------|-----------|--------------
+[Red Pitaya](http://www.redpitaya.com) | dual TX/RX Zynq FPGA/dual-core CPU | $166
 [GPS 1 PPS](https://www.adafruit.com/product/746) | Provides absolute time ~ 100 ns in TTL pulse | $40
 
 
