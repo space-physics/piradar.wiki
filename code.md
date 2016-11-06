@@ -36,6 +36,8 @@ medium | storage [GB] | storage [days] | cost [USD] | cost/day [USD]
 micro SD | 200 | 11 | 70 | 6.36
 USB HDD | 8000 | 462 | 250 | 0.54
 
+Thus with trivial data reduction, each site could go years between human visits with an HDD.
+
 ### SD card lifecycle
 Let's assume 1000 complete writes for simplicity.
 That's an 11*1000/365 ~ 30 year SD card lifetime.
