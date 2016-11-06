@@ -7,6 +7,11 @@ Rpi 3     | Ettus B200 | (same B200) | 35 + 715 + 0 = $750
 NUC / i5  | RTL2382 + 2x upconverter | HackRF One | 520 + 2*50 + 324 = $944
 NUC / i5  | Ettus B200 | (same B200)   |   520 + 715 + 0 = $1235 
 
+module | description | subtotal cost
+-------|-------------|--------------
+[GPS 1 PPS](https://www.adafruit.com/product/746) | Provides absolute time ~ 100 ns in TTL pulse | $40
+
+
 The ionospheric radar or data transceiver can be broken down into six components:
 
 1. antenna: suitable for NVIS. For this list, we include impedance matching with antenna.
