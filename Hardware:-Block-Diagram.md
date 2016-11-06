@@ -24,40 +24,18 @@ Consider we may want to operate as low as 3.5 MHz.
 **Power supply:** bias voltage is typically all that's needed, which is particular to the diode and is what makes the diode switch. I.e. the control voltage *is* the power supply.
 
 ### Receiver
-Previous experiments used an expensive Ettus Research transceiver.
-Perhaps a $20 RTL2832-based USB receiver can do the job.
-[SpyVerter](http://www.rtl-sdr.com/review-of-the-spyverter-upconverter/) costs $49 and is said to be of good quality (but good enough for this project w.r.t. jitter?).
-If the receiver doesn't have the frequency range you want to listen in, you can use an upconverter to get in range (e.g. filter and mixer).
+GnuRadio/Red Pitaya DDC (on the FPGA) yields streaming baseband data from RF coming in the antenna. An analog upconverter is no longer needed as in the legacy system.
 
-**Power supply:** Depends on the exact receiver--might be over the USB connector.
-
-### Upconverter
-This may be implemented as a fixed-frequency oscillator, bandpass filter, and mixer.
-Here is an [integrated RTL2832](http://www.zao.jp/radio/soft66rtl/soft66q.php) with convertor etc. for under $50 covering 3 kHz to 1.7 GHz.
-You can find [several more](http://www.rtl-sdr.com/tag/upconverter/) integrated and modular frequency convertor solutions.
-
-**Power supply:** Depends on the exact architecture.
+The receiver is integral to the Red Pitaya board:  ADC -> FPGA -> DDC -> CPU -> processing -> range, polarity, doppler, etc.
 
 ### Transmitter
-One of the first things to tackle is whether it's wiser to just use a PLL or DDS chip that can talk to any singleboard computer, perhaps using an eval kit.
-Although it does seem cool to use the built-in Raspberry Pi PLL, there are also upsides to not being dependent on one piece of hardware that could change at any time.
+GnuRadio/Red Pitaya DUC (on the FPGA) yields RF from the generated phase-modulated waveform to the antenna. An analog downconverter is no longer needed as in the legacy system.
 
-Synthesizers choices would be along the lines of:
-
-* [AD9834](http://www.digikey.com/catalog/en/partgroup/ad9834-ad9838/9595) $10 chip up to 75 MHz center frequency, DDS arbitrary modulation, [AD9834 eval board](http://www.analog.com/media/en/technical-documentation/user-guides/UG-266.pdf) under $100.
-
-We will need to consider which parameters we need to modulate (amplitude, phase, frequency) with our psuedonoise waveform.
-
-**Power supply:** Depends on exact architecture. Needs to be well filtered to avoid unintentional modulation leaking onto the transmitted waveform.
+The transmitter is integral to the Red Pitaya board:  digital phase modulated waveform -> CPU -> FPGA -> DUC -> DAC
 
 ### Transmitter filter
 [§ 97.307(d)](https://www.law.cornell.edu/cfr/text/47/97.307) requires spurious emissions (harmonics are typically the largest spurious emission on unfiltered transmitters) to be suppressed to 43 dB below desired emission.
-This is typically accomplished via a low-pass filter.
-
-Why do need a transmitter filter when a [typical DDS](http://www.analog.com/media/en/technical-documentation/data-sheets/AD9834.pdf) is specified at better than -50 dBc spurious emissions?
-
-1. We may use an amplifier after the DDS that will have inherent non-linearities, creeping above -43 dBc
-2. An unfiltered transmitter can create intermodulation products with other higher-frequency transmitters nearby, leaking into our own receiver (or someone else's) even when the transmitter is off.
+This is typically accomplished via a low-pass filter. Besides its own emissions, an unfiltered transmitter can create intermodulation products with other higher-frequency transmitters nearby, leaking into our own receiver (or someone else's) even when the transmitter is off.
 
 Fixed-cutoff frequency LPFs are [available for less than $5](http://shop.qrp-labs.com/LPF).
 Initially we are interested in the 7 MHz band. 
@@ -65,8 +43,8 @@ When we move to transmitting on multiple bands (say adding 3.5 MHz) we would nee
 
 For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.
 
-It has to be a hardware filter because the DDS/PLL (or amplifier) generates the unwanted emissions in hardware due to non-ideal behavior. 
-There is not a practical way to eliminate the spurious emissions in software.
+It has to be a hardware filter because the unwanted emissions are generated in hardware due to non-ideal behavior. 
+There is not a practical way to eliminate all the spurious emissions in software.
 
 **Power supply:** If a passive unswitched filter, no power supply. If a bandswitched filter, would need a modest power supply.
 
