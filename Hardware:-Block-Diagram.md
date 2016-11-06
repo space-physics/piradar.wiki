@@ -8,21 +8,6 @@
 
 Receiver and transmitter use separate antennas for simplicity to start.
 
-### RF switching
-We need to avoid burning out the front end of the receiver on
-transmit.
-A PIN diode or mechanical relay can be used for this purpose.
-Given the low power and frequent switching, a PIN diode may be the
-suitable choice.
-
-[example of PIN diode switching](https://www.arrl.org/files/file/Technology/tis/info/pdf/9101024.pdf)
- You don't need the specific filters they used, it was just an example application.
-
-There are caveats of using PIN diodes at low frequencies, however.
-Consider we may want to operate as low as 3.5 MHz.
-
-**Power supply:** bias voltage is typically all that's needed, which is particular to the diode and is what makes the diode switch. I.e. the control voltage *is* the power supply.
-
 ### Receiver
 GnuRadio/Red Pitaya DDC (on the FPGA) yields streaming baseband data from RF coming in the antenna. An analog upconverter is no longer needed as in the legacy system.
 
@@ -65,6 +50,22 @@ The transmitter frequency can be adjusted to remove bias in the following ways:
 * clever method via 1PPS perhaps
 
 **Power supply:** Typically requires a clean power supply.
+
+
+### RF switching
+We need to avoid burning out the front end of the receiver on
+transmit.
+A PIN diode or mechanical relay can be used for this purpose.
+Given the low power and frequent switching, a PIN diode may be the
+suitable choice.
+
+[example of PIN diode switching](https://www.arrl.org/files/file/Technology/tis/info/pdf/9101024.pdf)
+ You don't need the specific filters they used, it was just an example application.
+
+There are caveats of using PIN diodes at low frequencies, however.
+Consider we may want to operate as low as 3.5 MHz.
+
+**Power supply:** bias voltage is typically all that's needed, which is particular to the diode and is what makes the diode switch. I.e. the control voltage *is* the power supply.
 
 #### GPSDO
 if needed, GPSDO reference provides a far more accurate frequency reference.
