@@ -1,17 +1,15 @@
-[Python Raspberry Pi radar transmit code](https://github.com/scienceopen/piradar)
+[PiRadar transmit code](https://github.com/scienceopen/piradar)
 This is a very basic test to see what the CPU could handle--generating and transmitting a live RF waveform.
-Juha did additional testing and found timing glitches that could be due to the non-deterministic Debian OS.
-In Oct. 2016 the Red Pitaya came to market with far better specs than Raspberry Pi-based radar for less cost and so we shifted to Red Pitaya
+Juha's testing found timing glitches with the Raspberry Pi transmitted signal probably due to the non-deterministic Debian OS.
+
+In Oct. 2016 the Red Pitaya came to market with far better specs than Raspberry Pi-based radar for less cost and so we shifted to Red Pitaya.
 
 
 <figure>
-<img src="https://www.scivision.co/images/2016/piradar_pm.png" alt="phase modulation spectrum for Raspberry Pi radar">
-<figcaption>Example of 10 kHz bandwidth phase modulation spectrum for Raspberry Pi PLL, sample rate 100 kHz</figcaption>
+<img src="https://www.scivision.co/images/2016/piradar_pm.png" alt="phase modulation spectrum for PiRadar">
+<figcaption>Example of 10 kHz bandwidth phase modulation spectrum for PiRadar, sample rate 100 kHz</figcaption>
 </figure>
 
-### examples of various Raspberry Pi radio transmit
-
-[example setup and code](/raspberry-pi-onboard-radio-iq-transmit-capabilities/)
 
 ### cloud and fog computing
 We want data to be relayed to the Internet and a cloud server for archival purposes and friendly presenation of data.
