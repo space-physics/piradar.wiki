@@ -1,8 +1,12 @@
 ## PiRadar Project Description
+The initial testing showed the Raspberry Pi PWM PLL could transmit useful waveforms, but some work was needed to cleanup timing glitches. 
+Conveniently, the [Red Pitaya](http://www.redpitaya.com) came to market Fall 2016, offering overall cheaper price than Raspberry Pi 3-based system with much better performance from Red Pitaya.
+
+
+## measured performance of concept test
 Initial experiments show that the CPU & PLL on the Raspberry Pi 3 may be capable of [transmitting](https://github.com/ha7ilm/rpitx-app-note) HF radar waveforms with sufficient spatial resolution to resolve interesting atmospheric disturbances.
 Implicit in that is the ability for the Raspberry Pi 3 to transmit broadband data over the horizon on HF using the ionosphere as a giant natural mirror 200 km in altitude.
 
-## measured performance of concept test
 Initial testing showed 20 ms jitter on transmit waveforms with Raspberry Pi PLL--need to reduce this by at least one order of magnitude to get useful radar resolution.
 
 [GPIO latency issues](https://github.com/raspberrypi/firmware/issues/516)
@@ -27,10 +31,7 @@ It shouldn't be too difficult to create digital_rf from a rtl_sdr dongle instead
 We generate a repeating pseurandom binary phase modulated waveform, 1000 bits and 100 microsecond baud length
 
 We test in lab doing an RF loop back.
-Send a short coded sequence and record that with a rtl_sdr (to start, using 50 MHz due to lack of downconverter).
-
-Juha thinks if we can't fix hardware jitter, there might be a way to use a Kroenecker product code with a short repeating snippet embedded into it, which allows measurement of short scale time jitter.
-
+Send a short coded sequence and record that.
 
 Juha's initial look seems to show frequencies are stable on the long term.
 They are approximately as accurate as the quartz crystal on the Raspberry Pi.
