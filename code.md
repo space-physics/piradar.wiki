@@ -1,6 +1,8 @@
 [PiRadar code](https://github.com/scienceopen/piradar)
 This code generates and decodes PiRadar waveforms.
 
+[Red Pitaya GNURadio setup procedure and example code](https://www.scivision.co/red-pitaya-gnuradio-setup/)
+
 
 <figure>
 <img src="https://www.scivision.co/images/2016/piradar_pm.png" alt="phase modulation spectrum for PiRadar">
