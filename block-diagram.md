@@ -1,6 +1,6 @@
 ## Block diagram
 
-![PiRadar block diagram](https://raw.githubusercontent.com/scienceopen/piradar/master/doc/block.svg)
+![PiRadar block diagram](https://www.scivision.co/images/2016/piradar-block-diagram.svg)
 *PiRadar block diagram*
 
 
