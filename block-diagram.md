@@ -1,10 +1,8 @@
 ## Block diagram
 
-![Red Pitaya Radar block diagram](https://www.scivision.co/images/2016/pitaya-radar-block-diagram.svg)
-*Red Pitaya Radar block diagram*
+![PiRadar block diagram](https://raw.githubusercontent.com/scienceopen/piradar/master/doc/block.svg)
+*PiRadar block diagram*
 
-![Radar conceptual block diagram](https://www.scivision.co/images/2016/piradar_block.svg)
-*Radar conceptual block diagram*
 
 Receiver and transmitter use separate antennas for simplicity to start.
 
