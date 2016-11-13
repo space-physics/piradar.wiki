@@ -1,5 +1,5 @@
 April 2016 testing showed that the Raspberry Pi PWM PLL could transmit useful waveforms, but some work was needed to cleanup timing glitches. 
-Conveniently, the [Red Pitaya](http://www.redpitaya.com) came to market Fall 2016, offering overall cheaper price than Raspberry Pi 3-based system with much better performance from Red Pitaya.
+Conveniently, the [Red Pitaya](http://www.redpitaya.com) came to market October 2016, offering overall cheaper price than Raspberry Pi 3-based system with much better performance from Red Pitaya.
 
 
 ## Initial Test Proposed for Nov. 2016
