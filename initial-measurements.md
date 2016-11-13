@@ -1,4 +1,5 @@
 April 2016 testing showed that the Raspberry Pi PWM PLL could transmit useful waveforms, but some work was needed to cleanup timing glitches. 
+It wasn't clear if the Raspberry Pi waveform timing glitch fix would be simple, since the issue may have been due to the non-deterministic operating system.
 Conveniently, the [Red Pitaya](http://www.redpitaya.com) came to market October 2016, offering overall cheaper price than Raspberry Pi 3-based system with much better performance from Red Pitaya.
 
 
