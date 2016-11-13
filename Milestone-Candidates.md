@@ -23,6 +23,7 @@ GNU Radio is a possible software solution. Consider the imminent need to have tr
 PC <- Ethernet <- Red Pitaya : is easier to prototype.
 
 Raspberry Pi 3 <- Ethernet <- Red Pitaya : may be necessary if Red Pitaya CPU isn't powerful enough for onboard processing.
+[Raspberry Pi network benchmarks](http://www.pidramble.com/wiki/benchmarks/networking) point to the Raspberry Pi 3 having adequate Ethernet bandwidth for a 1 MHz dual-channel ADC stream.
 
 1. working with already recorded data and http://www.atmos-meas-tech.net/9/829/2016/ what can we process onboard the Red Pitaya given limited CPU/RAM? Can we obtain this already recorded data? Just one or two examples is all we need.
 2. a first data reduction step is tagging obviously interesting data. Let's discuss with Juha et al about what are obviously interesting metrics. This data can then be flagged for long-term retention or priority over-the-air download or alerting.
