@@ -65,7 +65,7 @@ Carrier lifetime is the key specification for PIN diodes, you'd like to have it 
 E.g. 2 MHz <-> 0.5 μs cycle time. 
 However, I have seen amateur designs such the ARRL one above using non-PIN diodes like the 1N914 or even 1N4001 at these frequencies. 
 Those cheap diodes may be a future possibility but for now let's consider starting with the "good" $3 PIN diodes.
-An example PIN diode covering 100 kHz to 1.5 GHz is [Macom MA4P7102F](http://www.mouser.com/ProductDetail/MACOM/MA4P7102F-1072T/?qs=3Wmz%2FrCSAaFccNujJ6QY3w%3D%3D) for $3 each.
+An example PIN diode covering 100 kHz to 1.5 GHz is [Macom MA4P7102F](http://www.mouser.com/ProductDetail/MACOM/MA4P7102F-1072T/) for $3 each.
 
 **Power supply:** bias voltage is typically all that's needed, which is particular to the diode and is what makes the diode switch. I.e. the control voltage *is* the power supply.
 
