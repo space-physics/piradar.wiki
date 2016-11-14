@@ -6,7 +6,8 @@ GNU Radio is a possible software solution. Consider the imminent need to have tr
 
 1. Transmit a pseudorandom continuous phase modulated waveform with 100 kHz bandwidth centered at 3.7 MHz
 2. Receive this waveform at 3.7 MHz with 100 kHz bandwidth, DDC to complex baseband format. 
-3. Generate simple metric of data bandwidth vs. SNR and bandwidth in AWGN (should reasonably match theory)
+3. Determine what sort of RF switching if any is needed.
+4. Generate simple metric of data bandwidth vs. SNR and bandwidth in AWGN (should reasonably match theory)
 
 ### Data recording (saving signals for short & long term)
 
