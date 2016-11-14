@@ -7,24 +7,22 @@
 Receiver and transmitter use separate antennas for simplicity to start.
 
 ### Receiver
-GnuRadio/Red Pitaya DDC (on the FPGA) yields streaming baseband data from RF coming in the antenna. An analog upconverter is no longer needed as in the legacy system.
-
+GnuRadio/Red Pitaya DDC (on the FPGA) yields streaming baseband data from RF coming in the antenna. 
 The receiver is integral to the Red Pitaya board:  ADC -> FPGA -> DDC -> CPU -> processing -> range, polarity, doppler, etc.
 
 ### Transmitter
-GnuRadio/Red Pitaya DUC (on the FPGA) yields RF from the generated phase-modulated waveform to the antenna. An analog downconverter is no longer needed as in the legacy system.
-
+GnuRadio/Red Pitaya DUC (on the FPGA) yields RF from the generated phase-modulated waveform to the antenna.
 The transmitter is integral to the Red Pitaya board:  digital phase modulated waveform -> CPU -> FPGA -> DUC -> DAC
 
 ### Transmitter filter
+*For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.*
+
 [§ 97.307(d)](https://www.law.cornell.edu/cfr/text/47/97.307) requires spurious emissions (harmonics are typically the largest spurious emission on unfiltered transmitters) to be suppressed to 43 dB below desired emission.
 This is typically accomplished via a low-pass filter. Besides its own emissions, an unfiltered transmitter can create intermodulation products with other higher-frequency transmitters nearby, leaking into our own receiver (or someone else's) even when the transmitter is off.
 
 Fixed-cutoff frequency LPFs are [available for less than $5](http://shop.qrp-labs.com/LPF).
 Initially we are interested in the 7 MHz band. 
 When we move to transmitting on multiple bands (say adding 3.5 MHz) we would need to electrically switch between 3.5MHz and 7MHz filters as the 7MHz filter will pass the second harmonic of the 3.5MHz signal.
-
-For initial lab testing, we don't need this filter as long as we are not transmitting into an antenna.
 
 It has to be a hardware filter because the unwanted emissions are generated in hardware due to non-ideal behavior. 
 There is not a practical way to eliminate all the spurious emissions in software.
@@ -51,8 +49,9 @@ The transmitter frequency can be adjusted to remove bias in the following ways:
 
 
 ### RF switching
-We need to avoid burning out the front end of the receiver on
-transmit.
+*The exact RF switch topology will be determined by lab testing--it may be that NO switching is required!*
+
+We may need to avoid burning out the front end of the receiver on transmit.
 A PIN diode or mechanical reed relay can be used for this purpose.
 Given the low power and frequent switching, a PIN diode may be the suitable choice.
 
