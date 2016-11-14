@@ -1,7 +1,7 @@
 This page is about the leftmost items on the critical path, that are holding up other parts of development.
 
 ## December 2016
-Absolute timing reference is vital to measuring radar pulses--bistatic radar measures by absolute time delay
+Absolute timing reference is vital to measuring radar pulses--multistatic radar measures by absolute time delay
 
 1. has anyone (Pavel, NJIT, Haystack, et al) come up with a 1 PPS triggered transmit sequence?
 2. if not, how long till it's ready?
