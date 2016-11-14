@@ -1,11 +1,5 @@
 This page is about the leftmost items on the critical path, that are holding up other parts of development.
 
-## December 2016
-Absolute timing reference is vital to measuring radar pulses--multistatic radar measures by absolute time delay
-
-1. has anyone (Pavel, NJIT, Haystack, et al) come up with a 1 PPS triggered transmit sequence?
-2. if not, how long till it's ready?
-3. if not coming soon, consider using DPST PIN diode (or reuse DPDT loopback) transmit switch via GPIO and repeat the transmit waveform once, making the PIN switch cut on/off with precise absolute time.
 
 ##  November 2016
 
@@ -15,6 +9,13 @@ Absolute timing reference is vital to measuring radar pulses--multistatic radar 
 2. The PSK_red-pitaya.grc transmits/receives "on the air", setting a center transmit and receive frequency (say, 3.7 MHz or 50 MHz).
 3. Using a short hookup wire (or SMA-SMA jumper) from RX1 to TX1 of the Red Pitaya and setting transmit amplitude to 0.01 is a loopback test
 4. To confirm RF is actually being used, you can connect an external oscilloscope to the wire and watch the waveform stream by.
+
+### Absolute transmit/receive timing
+Absolute timing reference is vital to measuring radar pulses--multistatic radar measures by absolute time delay
+
+1. has anyone (Pavel, NJIT, Haystack, et al) come up with a 1 PPS triggered transmit sequence?
+2. if not, how long till it's ready?
+3. if not coming soon, consider using DPST PIN diode (or reuse DPDT loopback) transmit switch via GPIO and repeat the transmit waveform once, making the PIN switch cut on/off with precise absolute time.
 
 ### Confirm what RF switching is needed
 
