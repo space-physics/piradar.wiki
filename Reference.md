@@ -169,3 +169,21 @@ Normal COTS amateur radio gear struggles to [pass more than about 2.5 kHz instan
 * most nations allow at least 6-10 kHz instantaneous bandwidth for HF amateur radio transmissions, and bandwidth ~ range resolution, so we want the maximum legal bandwidth -- and may employ experimental licenses such as MIT Haystack currently holds to use more than 10 kHz bandwidth.
 * due to multiband coverage from 160-10m and beyond, ham radio oriented SDRs cost >$600 and require a desktop PC to operate.
 * a partial SDR transceiver is the [Pocket SDR](https://www.kickstarter.com/projects/1703258614/psdr-pocket-hf-sdr-transceiver-with-vna-and-gps/description) for $500 early adopter price, but it is a test device not yet ready for general use according to the creator. We could see if the pricing will change for a future run.
+
+
+## PIN Diode RF switching
+
+We may need to avoid burning out the front end of the receiver on transmit.
+A PIN diode or mechanical reed relay can be used for this purpose.
+Given the low power and frequent switching, a PIN diode may be the suitable choice.
+
+[example of PIN diode switching](https://www.arrl.org/files/file/Technology/tis/info/pdf/9101024.pdf)
+ You don't need the specific filters they used, it was just an example application.
+
+There are caveats of using PIN diodes at low frequencies, however.
+Consider we may want to operate as low as 3.5 MHz.
+Carrier lifetime is the key specification for PIN diodes, you'd like to have it be several cycles at your lowest frequency.
+E.g. 2 MHz <-> 0.5 μs cycle time. 
+However, I have seen amateur designs such the ARRL one above using non-PIN diodes like the 1N914 or even 1N4001 at these frequencies. 
+Those cheap diodes may be a future possibility but for now let's consider starting with the "good" $3 PIN diodes.
+An example PIN diode covering 100 kHz to 1.5 GHz is [Macom MA4P7102F](http://www.mouser.com/ProductDetail/MACOM/MA4P7102F-1072T/) for $3 each.
