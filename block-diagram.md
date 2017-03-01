@@ -51,7 +51,7 @@ The transmitter frequency can be adjusted to remove bias in the following ways:
 ### RF switching
 If less than about 20 dBm transmit power is used, it is possible to use [simple Skyworks SPDT switches](http://www.skyworksinc.com/uploads/documents/AS169_200105E.pdf) that cost about $1 and cover 300 kHz to 2.5 GHz.
 
-![PiRadar single antenna block diagram](https://www.scivision.co/assets/images/2017/piradar-pulse.svg)
+![PiRadar single antenna block diagram](https://www.scivision.co/assets/images/2017/pitaya-pulse.svg)
 *PiRadar block diagram*
 
 
