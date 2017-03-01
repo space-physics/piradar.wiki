@@ -1,6 +1,6 @@
 ## Block diagram
 
-![PiRadar block diagram with optional section](https://www.scivision.co/images/2016/piradar-block-diagram.svg)
+![PiRadar block diagram with optional section](https://www.scivision.co/assets/images/2016/piradar-block-diagram.svg)
 *PiRadar block diagram*
 
 
@@ -49,7 +49,12 @@ The transmitter frequency can be adjusted to remove bias in the following ways:
 
 
 ### RF switching
-*The exact RF switch topology will be determined by lab testing--it may be that NO switching is required!*
+If less than about 20 dBm transmit power is used, it is possible to use [simple Skyworks SPDT switches](http://www.skyworksinc.com/uploads/documents/AS169_200105E.pdf) that cost about $1 and cover 300 kHz to 2.5 GHz.
+
+![PiRadar single antenna block diagram](https://www.scivision.co/assets/images/2017/piradar-pulse.svg)
+*PiRadar block diagram*
+
+
 
 We may need to avoid burning out the front end of the receiver on transmit.
 A PIN diode or mechanical reed relay can be used for this purpose.
