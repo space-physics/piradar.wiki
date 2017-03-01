@@ -55,23 +55,7 @@ If less than about 20 dBm transmit power is used, it is possible to use [simple 
 *PiRadar block diagram*
 
 
-
-We may need to avoid burning out the front end of the receiver on transmit.
-A PIN diode or mechanical reed relay can be used for this purpose.
-Given the low power and frequent switching, a PIN diode may be the suitable choice.
-
-[example of PIN diode switching](https://www.arrl.org/files/file/Technology/tis/info/pdf/9101024.pdf)
- You don't need the specific filters they used, it was just an example application.
-
-There are caveats of using PIN diodes at low frequencies, however.
-Consider we may want to operate as low as 3.5 MHz.
-Carrier lifetime is the key specification for PIN diodes, you'd like to have it be several cycles at your lowest frequency.
-E.g. 2 MHz <-> 0.5 μs cycle time. 
-However, I have seen amateur designs such the ARRL one above using non-PIN diodes like the 1N914 or even 1N4001 at these frequencies. 
-Those cheap diodes may be a future possibility but for now let's consider starting with the "good" $3 PIN diodes.
-An example PIN diode covering 100 kHz to 1.5 GHz is [Macom MA4P7102F](http://www.mouser.com/ProductDetail/MACOM/MA4P7102F-1072T/) for $3 each.
-
-**Power supply:** bias voltage is typically all that's needed, which is particular to the diode and is what makes the diode switch. I.e. the control voltage *is* the power supply.
+**Power supply:** bias voltage is typically all that's needed, which is particular to the switch. I.e. the control voltage *is* the power supply.
 
 #### GPSDO
 if needed, GPSDO reference provides a far more accurate frequency reference.
