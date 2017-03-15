@@ -1,1 +1,19 @@
 ![Bent pipe radar transponder](https://raw.githubusercontent.com/scivision/piradar/master/doc/bentpipe.png)
+*Bent pipe radar transponder*
+
+This is the `xpond_red-pitaya.grc` example. 
+As a first test of the transponder alone, one could simply receive the AM broadcast band and transpond it up to a frequency where you have a receiver, whether in the 40 MHz or 27 MHz or whatever you have a receiver for.
+That would show that the idea of transponding works with this hardware.
+
+The essential functions of a radar transponder are:
+
+1. amplify incoming radar signal
+2. frequency translate incoming radar signal to frequency range radar receiver is listening at
+
+If one does not use a radar transponder, at the low frequencies the Red Pitaya is capable of transmitting/receiving at, one would just receive a jumble, it would be difficult to measure ranges to objects smaller than cars or buildings. 
+You're certainly welcome to try; you would probably start with an FMCW homodyne radar. 
+You could also make a Doppler radar, where you deliberately don't get much range information, just Doppler (velocity) like the earliest radars.
+
+To operate the radar in mode more like one would use to measure the ionosphere, and with the ability for the "target" to add impairments like frequency selective fading, random phase shift, and other errors requires an active transponder. 
+The only difference is that to do this you need to transmit and receive at different frequencies to avoid a feedback loop of having transmit and receive of the transponder on the same frequency.
+Then when you want to operate in true ionosphere measuring mode, just set the radar receive frequency to equal the transmit frequency.
