@@ -14,6 +14,6 @@ If one does not use a radar transponder, at the low frequencies the Red Pitaya i
 You're certainly welcome to try; you would probably start with an [FMCW homodyne radar](https://github.com/scivision/tincanradar) except using the 40 MHz band instead of 2.4 GHz like I did. 
 You could also make a Doppler radar, where you deliberately don't get much range information, just Doppler (velocity) like the earliest radars.
 
-To operate the radar in mode more like one would use to measure the ionosphere, and with the ability for the "target" to add impairments like frequency selective fading, random phase shift, and other errors requires an active transponder. 
+To operate the radar in a mode more like one would use to measure the ionosphere, and with the ability for the "target" to add impairments like frequency selective fading, random phase shift, and other errors requires an active transponder. 
 The only difference is that to do this you need to transmit and receive at different frequencies to avoid a feedback loop of having transmit and receive of the transponder on the same frequency.
 Then when you want to operate in true ionosphere measuring mode, just set the radar receive frequency to equal the transmit frequency.
