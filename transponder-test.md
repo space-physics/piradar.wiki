@@ -10,8 +10,8 @@ The essential functions of a radar transponder are:
 1. amplify incoming radar signal
 2. frequency translate incoming radar signal to frequency range radar receiver is listening at
 
-If one does not use a radar transponder, at the low frequencies the Red Pitaya is capable of transmitting/receiving at, one would just receive a jumble, it would be difficult to measure ranges to objects smaller than cars or buildings. 
-You're certainly welcome to try; you would probably start with an FMCW homodyne radar. 
+If one does not use a radar transponder, at the low frequencies the Red Pitaya is capable of transmitting/receiving at, you need large objects like buildings, aircraft and cars to get large radar returns. 
+You're certainly welcome to try; you would probably start with an [FMCW homodyne radar](https://github.com/scivision/tincanradar) except using the 40 MHz band instead of 2.4 GHz like I did. 
 You could also make a Doppler radar, where you deliberately don't get much range information, just Doppler (velocity) like the earliest radars.
 
 To operate the radar in mode more like one would use to measure the ionosphere, and with the ability for the "target" to add impairments like frequency selective fading, random phase shift, and other errors requires an active transponder. 
