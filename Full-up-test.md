@@ -1,3 +1,4 @@
+Before conducting a full field test as below, it is wise to test the system in parts and in the lab first to verify correct operation.
 
 ## Test planning
 Brainstorm: ideal to test through actual ionosphere for the final testing.
