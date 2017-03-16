@@ -1,3 +1,16 @@
+Before conducting a field test, it's beneficial to test the constituent parts of the radar, even using a higher frequency where it's easier to build antennas to test with targets smaller and closer than the ionosphere. 
+In general the three essential functions of a radar are:
+
+1. time synchronization: ability to send/receive with accurate absolute time--here provided by GPS.
+2. transmit: ability to send a signal at a desired RF frequency and bandwidth, with accurate timing
+3. receive: ability to receive a signal at a desired RF frequency and bandwidth, with accurate timing
+
+## 1. Timing test
+This test requires [Pavel Demin's radar code](https://github.com/pavel-demin/red-pitaya-notes/tree/develop/projects/radar) and to [setup an SD card for Red Pitaya](https://www.scivision.co/red-pitaya-pi-radar-setup/). Since this code is untested, it is quite likely to need some changes to fit our needs.
+
+
+
+
 ![Bent pipe radar transponder](https://raw.githubusercontent.com/scivision/piradar/master/doc/bentpipe.png)
 *Bent pipe radar transponder*
 
