@@ -8,14 +8,14 @@ In general the three essential functions of a radar are:
 ## 1. Timing test
 This test requires [Pavel Demin's radar code](https://github.com/pavel-demin/red-pitaya-notes/tree/develop/projects/radar) and to [setup an SD card for Red Pitaya](https://www.scivision.co/red-pitaya-pi-radar-setup/). Since this code is untested, it is quite likely to need some changes to fit our needs.
 
-![PiRadar transmit timing test](https://raw.githubusercontent.com/scivision/piradar/master/doc/labtest_tx.svg)
+![PiRadar transmit timing test](https://www.scivision.co/assets/images/2017/labtest_tx.svg)
 
 ## 2. Transmit/receive test
 The antennas can be build from wooden dowels with solid wire attached. 
 The dowels are about $1 each from Home Depot.
 The test is run in the 38-50 MHz licence free range since this fits within the Red Pitaya maximum frequency while using shorter/smaller antennas.
 
-![PiRadar transmit timing test](https://raw.githubusercontent.com/scivision/piradar/master/doc/labtest_rx.svg)
+![PiRadar transmit timing test](https://www.scivision.co/assets/images/2017/labtest_rx.svg)
 
 ## 3. Monostatic radar test
 
@@ -27,7 +27,7 @@ Taking the radar outside, can it detect range/Doppler of people and cars/trucks?
 
 ## Transponder
 
-![Bent pipe radar transponder](https://raw.githubusercontent.com/scivision/piradar/master/doc/bentpipe.png)
+![Bent pipe radar transponder](https://www.scivision.co/assets/images/2017/bentpipe.png)
 *Bent pipe radar transponder*
 
 This is the `xpond_red-pitaya.grc` example. 
