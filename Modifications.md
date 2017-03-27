@@ -2,6 +2,8 @@
 The Red Pitaya v1.1, in its product placement as an oscilloscope has DC coupling with order 1M ohm impedance at low frequencies and hundreds of ohms at the upper end of its frequency range ~ 50 MHz. 
 The links below detail removal and replacement of several components.
 
+Perhaps the most worthwhile is a simple addition of suppression, soldering between center pin and ground of PCB SMA jacks something like GBLC03C-LF-T7 as per references below.
+
 However, if you're just starting out, you can start the modifications incrementally. 
 You could start with a coupling capacitor between 2 and 5 of CN16, that would attenuate very low frequency signals such as coupling from power lines that could clip the ADC or analog circuitry.
 
