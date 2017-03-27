@@ -1,3 +1,14 @@
+## Motivation
+The Red Pitaya v1.1, in its product placement as an oscilloscope has DC coupling with order 1M ohm impedance at low frequencies and hundreds of ohms at the upper end of its frequency range ~ 50 MHz. 
+The links below detail removal and replacement of several components.
+
+However, if you're just starting out, you can start the modifications incrementally. 
+You could start with a coupling capacitor between 2 and 5 of CN16, that would attenuate very low frequency signals such as coupling from power lines that could clip the ADC or analog circuitry.
+
+Next, you could try a 1:9 or 1:16 transformer to get a better impedance match.
+
+For PiRadar, low frequencies in the 2-10 MHz range are typical, so initially MDS was not a priority due to ambient noise.
+Bypassing the front-end op amp improved IMD3 significantly, though that requires fine soldering.
 
 ## Red Pitaya Modifications
 from Phil Erickson:
