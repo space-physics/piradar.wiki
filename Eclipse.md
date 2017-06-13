@@ -8,4 +8,5 @@ To get the sharpest on/off transition in solar excitation, one notional system t
 
 
 ## Reference
-[KML file of eclipse path (for Google Earth)](http://www.eclipse2017.org/2017/2017_anim.HTM)
+* [KML file of eclipse path (for Google Earth)](http://www.eclipse2017.org/2017/2017_anim.HTM)
+* [State of Tennessee GNSS reference receiver map](https://www.tn.gov/tdot/article/roadway-design-gnss-reference-network)
