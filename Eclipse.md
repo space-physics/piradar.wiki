@@ -22,4 +22,7 @@ The geographic diversity also implies temporal diversity, as we watch the same p
 
 ## Reference
 * [KML file of eclipse path (for Google Earth)](http://www.eclipse2017.org/2017/2017_anim.HTM)
+
+### GNSS reference receivers
+* [State of South Carolina GNSS reference receivers](http://rfa.sc.gov/geodetic/rtnstatus)
 * [State of Tennessee GNSS reference receiver map](https://www.tn.gov/tdot/article/roadway-design-gnss-reference-network)
