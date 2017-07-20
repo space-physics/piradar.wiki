@@ -22,7 +22,20 @@ The geographic diversity also implies temporal diversity, as we watch the same p
 
 ## Reference
 * [KML file of eclipse path (for Google Earth)](http://www.eclipse2017.org/2017/2017_anim.HTM)
-
-### GNSS reference receivers
-* [State of South Carolina GNSS reference receivers](http://rfa.sc.gov/geodetic/rtnstatus)
 * [State of Tennessee GNSS reference receiver map](https://www.tn.gov/tdot/article/roadway-design-gnss-reference-network)
+
+### GNSS reference receivers: South Carolina
+[State of South Carolina GNSS reference receivers](http://rfa.sc.gov/geodetic/rtnstatus)
+Most of the sites appear to have 1 second cadence.
+The GNSS receivers via standard data inversion techniques provide information on the state of the ionosphere before, during, and after the eclipse.
+GNSS receivers of interest include:
+
+GNSS RX | Location
+--------|---------
+COLA    | Columbia
+SCSR    | Sumter
+SCGT    | Greenville
+SCWT    |
+SCLN    |
+SCSM    |
+SCOG    | 
