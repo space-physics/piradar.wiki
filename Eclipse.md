@@ -5,15 +5,13 @@ The node was in Hamilton Branch State Park, near Modoc, SC.
 ![Solar eclipse path SE US Aug 2017](https://raw.githubusercontent.com/scivision/piradar/master/eclipse_path_SE.png)
 
 ## Transmitter siting
-PiRadar nodes anticipated to support the VA Tech ionosonde transmitter, which in the vicinity of Sumter, SC. 
+The VA Tech ionosonde transmitter was on the Poinsett Electronic Combat Range, near Wedgewood, SC. 
 The transmitter is in the northeast edge of the total eclipse.
 
 ## Receiver siting
 To get the sharpest on/off transition in solar excitation, the receivers are on the other side of the eclipse zone.
-Here are some candidate locations. 
-While normally we might consider solar power for this effort with batteries, due to NRE time constraints we also consider using 120 Vac shore power.
 
-### Possible receiver sites
+### Candidate receiver sites
 The geographic diversity also implies temporal diversity, as we watch the same process repeatedly (assuming releatively homogeneous background ionosphere).
 
 * Baker Creek State Park (33.89N, -82.36W)
