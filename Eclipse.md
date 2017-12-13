@@ -1,5 +1,6 @@
 ## Aug 21 2017 Eclipse Experiment
-This experiment will consist of 3 PiRadar nodes in coordination with the Virginia Tech ionosonde experiment, which has 3 sites across the US.
+This experiment consisted of a PiRadar node in coordination with the Virginia Tech ionosonde experiment, which has 3 sites across the US. 
+The node was in Hamilton Branch State Park, near Modoc, SC.
 
 ![Solar eclipse path SE US Aug 2017](https://raw.githubusercontent.com/scivision/piradar/master/eclipse_path_SE.png)
 
